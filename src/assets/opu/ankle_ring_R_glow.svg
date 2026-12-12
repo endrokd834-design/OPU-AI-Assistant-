@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="96" viewBox="0 0 144 96" fill="none">
+  <g transform="translate(184 180)">
+
+      <defs><filter id="ankle_ring_R_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+      <g filter="url(#ankle_ring_R_glow_f)">
+        <line x1="-151.6" y1="-132" x2="-72.4" y2="-132" stroke="#00F0FF" stroke-width="6" stroke-linecap="round" opacity="0.88"/>
+      </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="164" viewBox="0 0 164 164" fill="none">
+  <g transform="translate(-22 918)">
+
+      <defs>
+        <linearGradient id="knee_guard_L_kg" x1="59" y1="-896" x2="149" y2="-776" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#F6F2FF"/>
+          <stop offset="40%" stop-color="#C7B8FF"/>
+          <stop offset="75%" stop-color="#8B5CF6"/>
+          <stop offset="100%" stop-color="#3B2378"/>
+        </linearGradient>
+        <filter id="knee_guard_L_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="4"/>
+  </filter>
+        <filter id="knee_guard_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.8"/>
+  </filter>
+      </defs>
+      <!-- Soft AO shadow behind shield -->
+      <path d="M 104 -896 L 158 -858 L 152 -794 L 104 -770 L 56 -794 L 50 -858 Z" fill="#080D36" opacity="0.55" filter="url(#knee_guard_L_ao)"/>
+      <!-- Hexagonal lavender-silver shield -->
+      <path d="M 104 -900 L 156 -862 L 150 -798 L 104 -772 L 58 -798 L 52 -862 Z" fill="url(#knee_guard_L_kg)" stroke="#FFD23F" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Beveled inner facet + glossy highlight -->
+      <path d="M 68 -858 L 104 -886 L 140 -858" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.65" filter="url(#knee_guard_L_sp)"/>
+      <!-- Bright cyan diamond crystal + side lights -->
+      <path d="M 104 -870 L 128 -842 L 104 -802 L 80 -842 Z" fill="#26F3FF" stroke="#FFFFFF" stroke-width="1.6"/>
+      <path d="M 104 -850 Q 106.4 -842.4 114 -840 Q 106.4 -837.6 104 -830 Q 101.6 -837.6 94 -840 Q 101.6 -842.4 104 -850 Z" fill="#FFFFFF" opacity="0.92"/>
+      <circle cx="68" cy="-830" r="4" fill="#3DFFA2" stroke="#FFFFFF" stroke-width="1"/>
+      <circle cx="140" cy="-830" r="4" fill="#3DFFA2" stroke="#FFFFFF" stroke-width="1"/>
+  </g>
+</svg>

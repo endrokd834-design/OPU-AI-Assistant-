@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="265" viewBox="0 0 470 265" fill="none">
+  <g transform="translate(235 2050)">
+
+    <defs><filter id="belt_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="9" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+    <g filter="url(#belt_glow_f)">
+      <path d="M 0 -1968 L 28 -1942 L 0 -1906 L -28 -1942 Z" fill="#26F3FF" opacity="0.88"/>
+      <path d="M -158.4 -1984 Q 0 -1938 158.4 -1984" stroke="#FF3EC0" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
+      <path d="M -206.4 -1802 C -135 -1825 -62 -1865 -18 -1918 M 206.4 -1802 C 135 -1825 62 -1865 18 -1918" stroke="#26F3FF" stroke-width="3.5" stroke-linecap="round" opacity="0.78"/>
+    </g>
+  </g>
+</svg>

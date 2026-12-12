@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="265" viewBox="0 0 470 265" fill="none">
+  <g transform="translate(235 2050)">
+
+    <defs>
+      <linearGradient id="belt_bt" x1="-180" y1="-1980" x2="180" y2="-1980" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#A56BFF"/>
+        <stop offset="50%" stop-color="#FF3EC0"/>
+        <stop offset="100%" stop-color="#A56BFF"/>
+      </linearGradient>
+      <linearGradient id="belt_pp" x1="0" y1="-1965" x2="0" y2="-1805" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#A56BFF" stop-opacity="0.9"/>
+        <stop offset="60%" stop-color="#2D6BFF" stop-opacity="0.82"/>
+        <stop offset="100%" stop-color="#26F3FF" stop-opacity="0.76"/>
+      </linearGradient>
+    </defs>
+    <!-- Short split peplum overskirt flaps (front-left / front-right) with sheer glowing edge -->
+    <path d="M -174.4 -1962 C -204.4 -1892 -220.4 -1832 -206.4 -1802 C -135 -1825 -62 -1865 -18 -1918 Z" fill="url(#belt_pp)" stroke="#D8CCFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 174.4 -1962 C 204.4 -1892 220.4 -1832 206.4 -1802 C 135 -1825 62 -1865 18 -1918 Z" fill="url(#belt_pp)" stroke="#D8CCFF" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Layered magenta-violet belt-sash with gold trim -->
+    <path d="M -170.4 -2014 C -82 -1982 -32 -1970 0 -1970 C 32 -1970 82 -1982 170.4 -2014 L 184.4 -1952 C 94 -1916 40 -1902 0 -1902 C -40 -1902 -94 -1916 -184.4 -1952 Z" fill="url(#belt_bt)" stroke="#FFD23F" stroke-width="2.6"/>
+    <!-- Central diamond gem buckle -->
+    <path d="M 0 -1978 L 36 -1942 L 0 -1894 L -36 -1942 Z" fill="#101B5C" stroke="#FFD23F" stroke-width="2.6"/>
+    <path d="M 0 -1966 L 24 -1942 L 0 -1908 L -24 -1942 Z" fill="#26F3FF" stroke="#FFFFFF" stroke-width="1.6"/>
+  </g>
+</svg>

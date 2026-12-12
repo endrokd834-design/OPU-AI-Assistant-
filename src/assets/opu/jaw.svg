@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="116" viewBox="0 0 330 116" fill="none">
+  <g transform="translate(165 2958)">
+
+    <defs>
+      <linearGradient id="jaw_jaw" x1="0" y1="-2942" x2="0" y2="-2860" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FFDCC2" stop-opacity="0"/>
+        <stop offset="28%" stop-color="#FFDCC2"/>
+        <stop offset="100%" stop-color="#F5B896"/>
+      </linearGradient>
+    </defs>
+    <path d="M -142 -2932 C -95 -2894 95 -2894 142 -2932 L 136 -2906 C 110 -2870 56 -2858 0 -2858 C -56 -2858 -110 -2870 -136 -2906 Z" fill="url(#jaw_jaw)"/>
+    <path d="M -137 -2908 C -110 -2870 -56 -2858 0 -2858 C 56 -2858 110 -2870 137 -2908" stroke="#C97E63" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

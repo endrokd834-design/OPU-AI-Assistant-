@@ -1,0 +1,96 @@
+{
+  "name": "nod_yes",
+  "duration": 1.35,
+  "layer": "gesture",
+  "priority": 4,
+  "blendIn": 0.14,
+  "blendOut": 0.22,
+  "canOverlapWith": [
+    "wave",
+    "wave_big",
+    "point_left",
+    "point_right",
+    "point_up",
+    "hand_on_chest",
+    "explain_open_palm"
+  ],
+  "bones": [
+    "neck",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.1,
+    "action": 0.3,
+    "overshoot": 0.38,
+    "settle": 1.1
+  },
+  "tracks": [
+    {
+      "bone": "neck",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.1,
+          "angle": -3
+        },
+        {
+          "t": 0.3,
+          "angle": 10
+        },
+        {
+          "t": 0.54,
+          "angle": -4
+        },
+        {
+          "t": 0.8,
+          "angle": 10
+        },
+        {
+          "t": 1.06,
+          "angle": -3
+        },
+        {
+          "t": 1.35,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.12,
+          "angle": -4
+        },
+        {
+          "t": 0.34,
+          "angle": 8
+        },
+        {
+          "t": 0.58,
+          "angle": -3
+        },
+        {
+          "t": 0.84,
+          "angle": 7
+        },
+        {
+          "t": 1.1,
+          "angle": -2
+        },
+        {
+          "t": 1.35,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

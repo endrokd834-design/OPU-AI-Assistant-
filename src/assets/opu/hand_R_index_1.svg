@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="112" viewBox="0 0 64 112" fill="none">
+  <g transform="translate(344 1526)">
+
+          <defs>
+            <linearGradient id="hand_R_index_1_fg" x1="-304.61" y1="-1502.6" x2="-318.79" y2="-1438.31" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF3E8"/>
+              <stop offset="50%" stop-color="#FFDCC2"/>
+              <stop offset="100%" stop-color="#F5B896"/>
+            </linearGradient>
+            <filter id="hand_R_index_1_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.4"/>
+  </filter>
+            <clipPath id="hand_R_index_1_cp"><path d="M -331.39 -1497.4 Q -324.32 -1468 -318.79 -1438.31 Q -303.76 -1426.74 -294.16 -1443.1 Q -300.15 -1472.7 -304.61 -1502.6 Q -320.91 -1515 -331.39 -1497.4 Z"/></clipPath>
+          </defs>
+          <path d="M -331.39 -1497.4 Q -324.32 -1468 -318.79 -1438.31 Q -303.76 -1426.74 -294.16 -1443.1 Q -300.15 -1472.7 -304.61 -1502.6 Q -320.91 -1515 -331.39 -1497.4 Z" fill="url(#hand_R_index_1_fg)" stroke="#C97E63" stroke-width="1.4" stroke-linejoin="round"/>
+          <g clip-path="url(#hand_R_index_1_cp)">
+            <!-- Soft inter-finger / shadow side shading -->
+            <path d="M -304.61 -1502.6 Q -300.15 -1472.7 -294.16 -1443.1" stroke="#E69E7E" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+            <!-- Glossy highlight on upper-left plane -->
+            <path d="M -321.92 -1495.16 L -311.55 -1443.8" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" opacity="0.52" filter="url(#hand_R_index_1_sp)"/>
+            <!-- Soft pink blush at fingertip or knuckle + subtle joint fold line -->
+            <circle cx="-306.47" cy="-1440.71" r="13.3" fill="#FF9CA6" opacity="0.18"/>
+                   <path d="M -299.33 -1442.1 Q -306.09 -1438.74 -313.62 -1439.32" stroke="#B86B4E" stroke-width="1.2" stroke-linecap="round" opacity="0.52"/>
+          </g>
+  </g>
+</svg>

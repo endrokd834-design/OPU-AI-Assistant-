@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="302" viewBox="0 0 280 302" fill="none">
+  <g transform="translate(3 257)">
+
+        <!-- Tongue & glowing cyan criss-cross laces -->
+        <path d="M 101.3 -160 L 161.3 -160 L 169.3 -68 L 93.3 -68 Z" fill="#0E1F7A" stroke="#00F0FF" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M 109.3 -148 L 153.3 -130 M 153.3 -148 L 109.3 -130 M 107.3 -126 L 155.3 -108 M 155.3 -126 L 107.3 -108" stroke="#26F3FF" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- Two futuristic velcro straps with cyan light strips & gold clasps -->
+        <rect x="87.3" y="-158" width="88" height="14" rx="5" fill="#1B3FB8" stroke="#FFD23F" stroke-width="1.8"/>
+        <line x1="99.3" y1="-151" x2="163.3" y2="-151" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+        <rect x="85.3" y="-118" width="92" height="14" rx="5" fill="#1B3FB8" stroke="#FFD23F" stroke-width="1.8"/>
+        <line x1="97.3" y1="-111" x2="165.3" y2="-111" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+        <!-- Lime-mint & coral-orange indicator lights -->
+        <circle cx="117.3" cy="-76" r="3.4" fill="#3DFFA2"/>
+        <circle cx="131.3" cy="-74" r="3.8" fill="#00F0FF"/>
+        <circle cx="145.3" cy="-76" r="3.4" fill="#FF7A45"/>
+  </g>
+</svg>

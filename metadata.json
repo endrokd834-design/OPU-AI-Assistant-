@@ -1,0 +1,6 @@
+{
+  "name": "OPU — Holographic AI Princess Assistant",
+  "description": "Holographic 2.5D AI princess assistant with expressive facial animation, Bengali & English lip-sync, gesture rig, voice interaction, and offline PWA support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

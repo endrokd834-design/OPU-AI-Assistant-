@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="234" viewBox="0 0 204 234" fill="none">
+  <g transform="translate(-260 1700)">
+
+      <defs>
+        <linearGradient id="palm_L_pm" x1="317" y1="-1672" x2="417" y2="-1496" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFF3E8"/>
+          <stop offset="52%" stop-color="#FFDCC2"/>
+          <stop offset="100%" stop-color="#F5B896"/>
+        </linearGradient>
+        <radialGradient id="palm_L_hol" cx="366" cy="-1576" r="46" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E39778" stop-opacity="0.34"/>
+          <stop offset="100%" stop-color="#FFDCC2" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="palm_L_th" cx="326" cy="-1610" r="48" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFF3E8"/>
+          <stop offset="62%" stop-color="#FFDCC2"/>
+          <stop offset="100%" stop-color="#F0AC8B"/>
+        </radialGradient>
+        <filter id="palm_L_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="4"/>
+  </filter>
+        <filter id="palm_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+        <filter id="palm_L_rm" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+        <clipPath id="palm_L_cp"><path d="M 326 -1678
+      C 352 -1684 386 -1682 404 -1658
+      C 424 -1626 436.8 -1574 433.81 -1518
+      C 427.82 -1488 388 -1482 362 -1482
+      C 326 -1482 293.18 -1492 290.19 -1524
+      C 284.21 -1568 304 -1628 326 -1678 Z"/></clipPath>
+      </defs>
+      <path d="M 326 -1678
+      C 352 -1684 386 -1682 404 -1658
+      C 424 -1626 436.8 -1574 433.81 -1518
+      C 427.82 -1488 388 -1482 362 -1482
+      C 326 -1482 293.18 -1492 290.19 -1524
+      C 284.21 -1568 304 -1628 326 -1678 Z" fill="url(#palm_L_pm)" stroke="#C97E63" stroke-width="1.5" stroke-linejoin="round"/>
+      <g clip-path="url(#palm_L_cp)">
+        <!-- Gentle central palm hollow shading -->
+        <ellipse cx="366" cy="-1576" rx="40" ry="44" fill="url(#palm_L_hol)"/>
+        <!-- Soft rounded thenar pad (thumb muscle bulge) -->
+        <path d="M 324 -1664 C 356 -1646 358 -1558 314 -1546 C 288 -1560 290 -1630 324 -1664 Z" fill="url(#palm_L_th)" opacity="0.92"/>
+        <ellipse cx="326" cy="-1614" rx="14" ry="26" fill="#FFFFFF" opacity="0.45" filter="url(#palm_L_sp)"/>
+        <!-- Soft hypothenar pad (pinky side cushion) -->
+        <path d="M 404 -1644 C 430 -1604 430 -1540 408 -1508 C 388 -1537 386 -1600 404 -1644 Z" fill="#FFE8D6" opacity="0.65"/>
+        <!-- 3 subtle palm crease lines (heart, head, life) in warm brown at 40% opacity -->
+        <path d="M 338 -1548 Q 380 -1542 416 -1530 M 334 -1578 Q 374 -1568 408 -1560 M 336 -1628 Q 360 -1594 352 -1552" stroke="#9E5840" stroke-width="1.5" stroke-linecap="round" opacity="0.40"/>
+        <!-- Soft knuckle blush & inter-finger web shadows -->
+        <ellipse cx="362" cy="-1500" rx="56" ry="12" fill="#FF8C94" opacity="0.22" filter="url(#palm_L_ao)"/>
+        <circle cx="320" cy="-1506" r="3.4" fill="#DF9678" opacity="0.65"/>
+        <circle cx="348" cy="-1502" r="3.4" fill="#DF9678" opacity="0.65"/>
+        <circle cx="378" cy="-1504" r="3.4" fill="#DF9678" opacity="0.65"/>
+        <circle cx="404" cy="-1510" r="3" fill="#DF9678" opacity="0.65"/>
+        <!-- Thin outer cyan rim-light -->
+        <path d="M 406 -1640 C 435.3 -1576 430.82 -1518 398 -1490" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.62" filter="url(#palm_L_rm)"/>
+      </g>
+  </g>
+</svg>

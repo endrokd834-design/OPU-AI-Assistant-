@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="234" viewBox="0 0 204 234" fill="none">
+  <g transform="translate(-260 1700)">
+
+      <defs>
+        <linearGradient id="palm_back_L_pb" x1="314" y1="-1672" x2="416" y2="-1496" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFF3E8"/>
+          <stop offset="55%" stop-color="#FFDCC2"/>
+          <stop offset="100%" stop-color="#F5B896"/>
+        </linearGradient>
+        <filter id="palm_back_L_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+        <filter id="palm_back_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+        <filter id="palm_back_L_rm" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+        <clipPath id="palm_back_L_cp"><path d="M 326 -1678
+      C 352 -1684 386 -1682 404 -1658
+      C 424 -1626 436.8 -1574 433.81 -1518
+      C 427.82 -1488 388 -1482 362 -1482
+      C 326 -1482 293.18 -1492 290.19 -1524
+      C 284.21 -1568 304 -1628 326 -1678 Z"/></clipPath>
+      </defs>
+      <path d="M 326 -1678
+      C 352 -1684 386 -1682 404 -1658
+      C 424 -1626 436.8 -1574 433.81 -1518
+      C 427.82 -1488 388 -1482 362 -1482
+      C 326 -1482 293.18 -1492 290.19 -1524
+      C 284.21 -1568 304 -1628 326 -1678 Z" fill="url(#palm_back_L_pb)" stroke="#C97E63" stroke-width="1.5" stroke-linejoin="round"/>
+      <g clip-path="url(#palm_back_L_cp)">
+        <!-- Soft metacarpal tendon highlight ridges & shadow grooves -->
+        <path d="M 350 -1654 L 320 -1508 M 360 -1656 L 348 -1504 M 370 -1654 L 378 -1506 M 380 -1650 L 404 -1512" stroke="#FFF3E8" stroke-width="5" stroke-linecap="round" opacity="0.65" filter="url(#palm_back_L_sp)"/>
+        <path d="M 356 -1638 L 334 -1512 M 366 -1638 L 364 -1510 M 376 -1636 L 391 -1514" stroke="#D68C6E" stroke-width="3.2" stroke-linecap="round" opacity="0.34" filter="url(#palm_back_L_ao)"/>
+        <!-- 4 soft knuckle dimples + blush -->
+        <circle cx="320" cy="-1506" r="7" fill="#FF9299" opacity="0.32" filter="url(#palm_back_L_ao)"/>
+        <circle cx="348" cy="-1500" r="7.5" fill="#FF9299" opacity="0.34" filter="url(#palm_back_L_ao)"/>
+        <circle cx="378" cy="-1503" r="7" fill="#FF9299" opacity="0.32" filter="url(#palm_back_L_ao)"/>
+        <circle cx="404" cy="-1510" r="6.5" fill="#FF9299" opacity="0.3" filter="url(#palm_back_L_ao)"/>
+        <circle cx="320" cy="-1506" r="3.4" fill="#FFF3E8" opacity="0.8"/>
+        <circle cx="348" cy="-1500" r="3.6" fill="#FFF3E8" opacity="0.85"/>
+        <circle cx="378" cy="-1503" r="3.4" fill="#FFF3E8" opacity="0.8"/>
+        <circle cx="404" cy="-1510" r="3" fill="#FFF3E8" opacity="0.78"/>
+        <!-- Small cyan circuit dot & micro trace -->
+        <path d="M 362 -1652 L 372 -1586" stroke="#00F0FF" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="372" cy="-1586" r="5" fill="#00F0FF" stroke="#FFFFFF" stroke-width="1.4"/>
+        <!-- Outer cyan rim light -->
+        <path d="M 404 -1648 C 436.8 -1577 430.82 -1518 398 -1490" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.65" filter="url(#palm_back_L_rm)"/>
+      </g>
+  </g>
+</svg>

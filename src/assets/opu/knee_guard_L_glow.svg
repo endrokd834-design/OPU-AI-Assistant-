@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
+  <g transform="translate(-14 926)">
+
+      <defs><filter id="knee_guard_L_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="9" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+      <g filter="url(#knee_guard_L_glow_f)">
+        <path d="M 104 -870 L 128 -842 L 104 -802 L 80 -842 Z" fill="#26F3FF" opacity="0.88"/>
+        <circle cx="68" cy="-830" r="5.5" fill="#3DFFA2" opacity="0.8"/>
+        <circle cx="140" cy="-830" r="5.5" fill="#3DFFA2" opacity="0.8"/>
+      </g>
+  </g>
+</svg>

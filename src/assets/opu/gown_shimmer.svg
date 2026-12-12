@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="1103" viewBox="0 0 860 1103" fill="none">
+  <g transform="translate(430 1980)">
+
+    <defs>
+      <linearGradient id="gown_shimmer_sh" x1="-380" y1="-1860" x2="360" y2="-982" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#26F3FF" stop-opacity="0"/>
+        <stop offset="38%" stop-color="#26F3FF" stop-opacity="0.22"/>
+        <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+        <stop offset="62%" stop-color="#FF3EC0" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#A56BFF" stop-opacity="0"/>
+      </linearGradient>
+      <filter id="gown_shimmer_bl" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+    </defs>
+    <g filter="url(#gown_shimmer_bl)">
+      <path d="M -385 -1022 L -195 -1087 L 365 -1800 L 210 -1860 Z" fill="url(#gown_shimmer_sh)" opacity="0.65"/>
+    </g>
+  </g>
+</svg>

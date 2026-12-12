@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="54" viewBox="0 0 108 54" fill="none">
+  <g transform="translate(54 2943.2)">
+
+    <defs>
+      <linearGradient id="mouth_closed_up" x1="0" y1="-2929.2" x2="0" y2="-2913.2" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FF8396"/>
+        <stop offset="100%" stop-color="#E25274"/>
+      </linearGradient>
+      <linearGradient id="mouth_closed_lw" x1="0" y1="-2917.2" x2="0" y2="-2899.2" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FF96A6"/>
+        <stop offset="100%" stop-color="#DF5475"/>
+      </linearGradient>
+      <filter id="mouth_closed_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1"/>
+  </filter>
+    </defs>
+    <!-- Upper & lower soft sculpted lips -->
+    <path d="M -38 -2921.2 C -18 -2929.2 -6 -2925.2 0 -2922.2 C 6 -2925.2 18 -2929.2 38 -2921.2 C 18 -2914.2 -18 -2914.2 -38 -2921.2 Z" fill="url(#mouth_closed_up)"/>
+    <path d="M -34 -2919.2 C -16 -2913.2 16 -2913.2 34 -2919.2 C 24 -2902.2 12 -2899.2 0 -2899.2 C -12 -2899.2 -24 -2902.2 -34 -2919.2 Z" fill="url(#mouth_closed_lw)"/>
+    <!-- Gentle upturned smile crease -->
+    <path d="M -40 -2923.2 Q -35 -2919.2 -30 -2917.2 C -12 -2913.2 12 -2913.2 30 -2917.2 Q 35 -2919.2 40 -2923.2" stroke="#9E3954" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Glossy lower-lip highlight -->
+    <ellipse cx="0" cy="-2907.2" rx="12" ry="3.2" fill="#FFFFFF" opacity="0.65" filter="url(#mouth_closed_sp)"/>
+  </g>
+</svg>

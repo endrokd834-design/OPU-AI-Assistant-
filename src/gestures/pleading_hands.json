@@ -1,0 +1,254 @@
+{
+  "name": "pleading_hands",
+  "duration": 2.1,
+  "layer": "gesture",
+  "priority": 7,
+  "blendIn": 0.2,
+  "blendOut": 0.3,
+  "canOverlapWith": [
+    "tilt_head_curious"
+  ],
+  "bones": [
+    "spine",
+    "upper_arm_L",
+    "upper_arm_R",
+    "lower_arm_L",
+    "lower_arm_R",
+    "hand_L",
+    "hand_R",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.14,
+    "action": 0.44,
+    "overshoot": 0.54,
+    "settle": 1.72
+  },
+  "zPresets": [
+    {
+      "t": 0.08,
+      "bone": "upper_arm_L",
+      "preset": "arm_front"
+    },
+    {
+      "t": 0.08,
+      "bone": "upper_arm_R",
+      "preset": "arm_front"
+    },
+    {
+      "t": 1.98,
+      "bone": "upper_arm_L",
+      "preset": "arm_default"
+    },
+    {
+      "t": 1.98,
+      "bone": "upper_arm_R",
+      "preset": "arm_default"
+    }
+  ],
+  "tracks": [
+    {
+      "bone": "spine",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -2
+        },
+        {
+          "t": 0.44,
+          "angle": 6
+        },
+        {
+          "t": 1.7,
+          "angle": 5
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -8
+        },
+        {
+          "t": 0.44,
+          "angle": 20
+        },
+        {
+          "t": 1.7,
+          "angle": 18
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -8
+        },
+        {
+          "t": 0.44,
+          "angle": 20
+        },
+        {
+          "t": 1.7,
+          "angle": 18
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 6
+        },
+        {
+          "t": 0.48,
+          "angle": 114,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.72,
+          "angle": 110
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 6
+        },
+        {
+          "t": 0.48,
+          "angle": 114,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.72,
+          "angle": 110
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "hand_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.22,
+          "angle": -6
+        },
+        {
+          "t": 0.52,
+          "angle": 22
+        },
+        {
+          "t": 1.72,
+          "angle": 20
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "hand_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.22,
+          "angle": -6
+        },
+        {
+          "t": 0.52,
+          "angle": 22
+        },
+        {
+          "t": 1.72,
+          "angle": 20
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": -2
+        },
+        {
+          "t": 0.46,
+          "angle": 11
+        },
+        {
+          "t": 1.7,
+          "angle": 10
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

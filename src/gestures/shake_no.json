@@ -1,0 +1,99 @@
+{
+  "name": "shake_no",
+  "duration": 1.5,
+  "layer": "gesture",
+  "priority": 5,
+  "blendIn": 0.14,
+  "blendOut": 0.24,
+  "canOverlapWith": [
+    "shrug",
+    "hands_on_hips"
+  ],
+  "bones": [
+    "neck",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.1,
+    "action": 0.28,
+    "overshoot": 0.36,
+    "settle": 1.25
+  },
+  "tracks": [
+    {
+      "bone": "neck",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.1,
+          "angle": 4
+        },
+        {
+          "t": 0.28,
+          "angle": -16
+        },
+        {
+          "t": 0.5,
+          "angle": 16
+        },
+        {
+          "t": 0.74,
+          "angle": -14
+        },
+        {
+          "t": 0.98,
+          "angle": 12
+        },
+        {
+          "t": 1.22,
+          "angle": -7
+        },
+        {
+          "t": 1.5,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.12,
+          "angle": 3
+        },
+        {
+          "t": 0.32,
+          "angle": -12
+        },
+        {
+          "t": 0.54,
+          "angle": 12
+        },
+        {
+          "t": 0.78,
+          "angle": -10
+        },
+        {
+          "t": 1.02,
+          "angle": 8
+        },
+        {
+          "t": 1.26,
+          "angle": -4
+        },
+        {
+          "t": 1.5,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

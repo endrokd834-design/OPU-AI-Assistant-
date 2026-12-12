@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <g transform="translate(316.18 1371.61)">
+
+            <defs>
+              <linearGradient id="hand_R_middle_nail_nl" x1="-300.18" y1="-1362.09" x2="-300.18" y2="-1349.12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF4F4"/>
+                <stop offset="55%" stop-color="#FFD4DA"/>
+                <stop offset="100%" stop-color="#F7A8B8"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="-300.18" cy="-1355.61" rx="5.18" ry="6.78" transform="rotate(-35.8 -300.18 -1355.61)" fill="url(#hand_R_middle_nail_nl)" stroke="#DA8D96" stroke-width="1"/>
+            <circle cx="-301.68" cy="-1358.1" r="2" fill="#FFFFFF" opacity="0.92"/>
+  </g>
+</svg>

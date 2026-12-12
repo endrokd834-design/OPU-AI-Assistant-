@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="132" viewBox="0 0 82 132" fill="none">
+  <g transform="translate(218 3111.6)">
+
+      <defs>
+        <linearGradient id="headset_cup_R_cup" x1="0" y1="-3095.6" x2="0" y2="-3019.6" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFFFFF"/>
+          <stop offset="48%" stop-color="#2D6BFF"/>
+          <stop offset="100%" stop-color="#0E1F7A"/>
+        </linearGradient>
+      </defs>
+      <!-- Smaller sleek ear ring + glowing cyan crystal ear ornament clip -->
+      <ellipse cx="-170" cy="-3057.6" rx="21" ry="38" fill="url(#headset_cup_R_cup)" stroke="#FFD23F" stroke-width="1.8"/>
+      <ellipse cx="-174" cy="-3057.6" rx="12" ry="26" fill="#0B1238" stroke="#00F0FF" stroke-width="2.4"/>
+      <ellipse cx="-176" cy="-3057.6" rx="5.5" ry="11" fill="#FF3EC0" stroke="#FFFFFF" stroke-width="1.2"/>
+      <!-- Glowing cyan crystal ear ornament clip at lower lobe -->
+      <path d="M -168 -3017.6 L -178 -3005.6 L -168 -2993.6 L -160 -3005.6 Z" fill="#26F3FF" stroke="#FFFFFF" stroke-width="1.4"/>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+{
+  "name": "count_fingers",
+  "duration": 2.8,
+  "layer": "gesture",
+  "priority": 7,
+  "blendIn": 0.2,
+  "blendOut": 0.3,
+  "canOverlapWith": [
+    "nod_yes"
+  ],
+  "bones": [
+    "upper_arm_R",
+    "lower_arm_R",
+    "hand_R"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.14,
+    "action": 0.36,
+    "overshoot": 0.44,
+    "settle": 2.45
+  },
+  "special": {
+    "fingerCountSequence": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "events": [
+    {
+      "t": 0.45,
+      "name": "count_1"
+    },
+    {
+      "t": 0.9,
+      "name": "count_2"
+    },
+    {
+      "t": 1.35,
+      "name": "count_3"
+    },
+    {
+      "t": 1.8,
+      "name": "count_4"
+    },
+    {
+      "t": 2.25,
+      "name": "count_5"
+    }
+  ],
+  "tracks": [
+    {
+      "bone": "upper_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": 6
+        },
+        {
+          "t": 0.38,
+          "angle": -28,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 2.42,
+          "angle": -25
+        },
+        {
+          "t": 2.8,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 4
+        },
+        {
+          "t": 0.42,
+          "angle": 86,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 2.44,
+          "angle": 82
+        },
+        {
+          "t": 2.8,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "hand_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.22,
+          "angle": 6
+        },
+        {
+          "t": 0.46,
+          "angle": -12
+        },
+        {
+          "t": 0.9,
+          "angle": -6
+        },
+        {
+          "t": 1.35,
+          "angle": -12
+        },
+        {
+          "t": 1.8,
+          "angle": -6
+        },
+        {
+          "t": 2.25,
+          "angle": -12
+        },
+        {
+          "t": 2.8,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

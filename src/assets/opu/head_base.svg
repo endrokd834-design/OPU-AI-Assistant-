@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="445" viewBox="0 0 364 445" fill="none">
+  <g transform="translate(182 3325)">
+
+    <defs>
+      <radialGradient id="head_base_face" cx="-16" cy="-3067.6" r="215" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FFF3E8"/>
+        <stop offset="56%" stop-color="#FFDCC2"/>
+        <stop offset="100%" stop-color="#F5B896"/>
+      </radialGradient>
+      <filter id="head_base_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+    </defs>
+    <!-- Softer, slightly fuller cheeks & rounded Disney/Pixar facial contour -->
+    <path d="M -158 -3089.6 C -160 -3236 -90 -3300 0 -3300 C 90 -3300 160 -3236 158 -3089.6 C 158 -3011.6 150 -2936 136 -2906 C 78 -2878 -78 -2878 -136 -2906 C -150 -2936 -158 -3011.6 -158 -3089.6 Z" fill="url(#head_base_face)" stroke="#C97E63" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Subtle warm forehead & cheekbone highlights -->
+    <ellipse cx="-24" cy="-3135.6" rx="46" ry="20" fill="#FFFFFF" opacity="0.34" filter="url(#head_base_sp)"/>
+  </g>
+</svg>

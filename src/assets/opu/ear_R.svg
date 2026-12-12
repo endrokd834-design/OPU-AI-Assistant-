@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="113" viewBox="0 0 66 113" fill="none">
+  <g transform="translate(194 3098.6)">
+
+      <defs>
+        <linearGradient id="ear_R_sk" x1="-142" y1="-3078.6" x2="-178" y2="-3008.6" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFDCC2"/>
+          <stop offset="100%" stop-color="#F5B896"/>
+        </linearGradient>
+      </defs>
+      <path d="M -144 -3075.6 C -176 -3083.6 -184 -3045.6 -174 -3013.6 C -166 -2993.6 -150 -2993.6 -142 -3009.6 Z" fill="url(#ear_R_sk)" stroke="#C97E63" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M -154 -3059.6 C -168 -3055.6 -166 -3031.6 -156 -3023.6" stroke="#C97E63" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+</svg>

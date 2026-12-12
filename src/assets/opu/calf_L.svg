@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="809" viewBox="0 0 200 809" fill="none">
+  <g transform="translate(-15 896)">
+
+      <defs>
+        <linearGradient id="calf_L_cf" x1="45.12" y1="-616" x2="185.92" y2="-616" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0E1F7A"/>
+          <stop offset="35%" stop-color="#1B3FB8"/>
+          <stop offset="58%" stop-color="#2D6BFF"/>
+          <stop offset="100%" stop-color="#0E1F7A"/>
+        </linearGradient>
+        <linearGradient id="calf_L_sg" x1="0" y1="-776" x2="0" y2="-192" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#5C7BFF" stop-opacity="0.45"/>
+          <stop offset="50%" stop-color="#A56BFF" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="#1B3FB8" stop-opacity="0.45"/>
+        </linearGradient>
+        <pattern id="calf_L_cw" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+    <rect x="0" y="0" width="6" height="12" fill="#0A144D" opacity="0.24"/>
+    <rect x="6" y="0" width="6" height="6" fill="#5CA8FF" opacity="0.16799999999999998"/>
+    <line x1="0" y1="0" x2="12" y2="0" stroke="#26F3FF" stroke-width="0.6" opacity="0.156"/>
+  </pattern>
+        <filter id="calf_L_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+        <filter id="calf_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+        <filter id="calf_L_rm" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+        <clipPath id="calf_L_cp"><path d="M 35.18 -836 Q 104 -871.2 172.82 -836 C 184.82 -741 185.92 -656 181.92 -591 C 171.92 -431 155.6 -217 151.6 -132 Q 112 -110 72.4 -132 C 68.4 -222 45.12 -471 49.12 -606 C 45.12 -691 29.18 -751 35.18 -836 Z"/></clipPath>
+      </defs>
+      <path d="M 35.18 -836 Q 104 -871.2 172.82 -836 C 184.82 -741 185.92 -656 181.92 -591 C 171.92 -431 155.6 -217 151.6 -132 Q 112 -110 72.4 -132 C 68.4 -222 45.12 -471 49.12 -606 C 45.12 -691 29.18 -751 35.18 -836 Z" fill="url(#calf_L_cf)" stroke="#101B5C" stroke-width="1.6"/>
+      <g clip-path="url(#calf_L_cp)">
+        <path d="M 35.18 -836 Q 104 -871.2 172.82 -836 C 184.82 -741 185.92 -656 181.92 -591 C 171.92 -431 155.6 -217 151.6 -132 Q 112 -110 72.4 -132 C 68.4 -222 45.12 -471 49.12 -606 C 45.12 -691 29.18 -751 35.18 -836 Z" fill="url(#calf_L_cw)"/>
+        <!-- Shin guard armor plate -->
+        <path d="M 86 -761 L 130 -761 L 134 -207 L 96 -207 Z" fill="url(#calf_L_sg)" stroke="#00F0FF" stroke-width="1.4"/>
+        <!-- Inner shadow + glossy highlight streak -->
+        <path d="M 45.18 -781 L 80.4 -177" stroke="#080D36" stroke-width="20" stroke-linecap="round" opacity="0.42" filter="url(#calf_L_ao)"/>
+        <path d="M 98 -741 L 108 -252" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.45" filter="url(#calf_L_sp)"/>
+        <!-- Curved cyan + magenta + lime-mint piping -->
+        <path d="M 114 -771 C 130 -616 124 -257 118 -172" stroke="#00F0FF" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 161.92 -671 C 167.92 -551 141.6 -227 137.6 -162" stroke="#3DFFA2" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 53.18 -751 Q 63.12 -616 84.4 -180" stroke="#FF3EC0" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+        <path d="M 181.92 -631 L 149.6 -157" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.65" filter="url(#calf_L_rm)"/>
+      </g>
+  </g>
+</svg>

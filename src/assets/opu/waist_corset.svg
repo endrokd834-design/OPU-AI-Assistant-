@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="190" viewBox="0 0 410 190" fill="none">
+  <g transform="translate(205 2075)">
+
+    <defs>
+      <linearGradient id="waist_corset_wc" x1="-158.4" y1="-1980" x2="158.4" y2="-1980" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0E1F7A"/>
+        <stop offset="28%" stop-color="#1B3FB8"/>
+        <stop offset="50%" stop-color="#2D6BFF"/>
+        <stop offset="72%" stop-color="#1B3FB8"/>
+        <stop offset="100%" stop-color="#0E1F7A"/>
+      </linearGradient>
+      <filter id="waist_corset_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+      <clipPath id="waist_corset_cp"><path d="M -174.4 -2057 C -154.4 -1980 -176.4 -1903 -176.4 -1903 Q 0 -1885 176.4 -1903 C 176.4 -1903 154.4 -1980 174.4 -2057 Q 0 -2043 -174.4 -2057 Z"/></clipPath>
+    </defs>
+    <path d="M -174.4 -2057 C -154.4 -1980 -176.4 -1903 -176.4 -1903 Q 0 -1885 176.4 -1903 C 176.4 -1903 154.4 -1980 174.4 -2057 Q 0 -2043 -174.4 -2057 Z" fill="url(#waist_corset_wc)" stroke="#101B5C" stroke-width="1.6"/>
+    <g clip-path="url(#waist_corset_cp)">
+      <!-- Lavender-silver side corset trim -->
+      <path d="M -170.4 -2057 L -124.4 -2047 L -128.4 -1899 L -174.4 -1903" fill="#C7B8FF" opacity="0.38"/>
+      <path d="M 170.4 -2057 L 124.4 -2047 L 128.4 -1899 L 174.4 -1903" fill="#C7B8FF" opacity="0.38"/>
+      <path d="M -146.4 -2018 Q 0 -2002 146.4 -2018 M -144.4 -1988 Q 0 -1972 144.4 -1988 M -148.4 -1958 Q 0 -1942 148.4 -1958" stroke="#00F0FF" stroke-width="2" opacity="0.82"/>
+      <path d="M -32 -2039 L -22 -1915" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.45" filter="url(#waist_corset_sp)"/>
+    </g>
+  </g>
+</svg>

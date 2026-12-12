@@ -1,0 +1,102 @@
+{
+  "name": "hello_nod",
+  "duration": 1.4,
+  "layer": "gesture",
+  "priority": 5,
+  "blendIn": 0.16,
+  "blendOut": 0.24,
+  "canOverlapWith": [
+    "wave",
+    "open_arms_welcome"
+  ],
+  "bones": [
+    "spine",
+    "neck",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.1,
+    "action": 0.34,
+    "overshoot": 0.44,
+    "settle": 1.12
+  },
+  "tracks": [
+    {
+      "bone": "spine",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.1,
+          "angle": -2
+        },
+        {
+          "t": 0.34,
+          "angle": 5
+        },
+        {
+          "t": 1.08,
+          "angle": 4
+        },
+        {
+          "t": 1.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "neck",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.12,
+          "angle": -3
+        },
+        {
+          "t": 0.36,
+          "angle": 9,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.1,
+          "angle": 7
+        },
+        {
+          "t": 1.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -3
+        },
+        {
+          "t": 0.38,
+          "angle": 6
+        },
+        {
+          "t": 1.12,
+          "angle": 5
+        },
+        {
+          "t": 1.4,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

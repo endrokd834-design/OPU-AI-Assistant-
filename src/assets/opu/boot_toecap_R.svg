@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="302" viewBox="0 0 280 302" fill="none">
+  <g transform="translate(277 257)">
+
+      <defs>
+        <linearGradient id="boot_toecap_R_tc" x1="-172.3" y1="-72" x2="-72.3" y2="-34" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ECE6FF"/>
+          <stop offset="48%" stop-color="#A56BFF"/>
+          <stop offset="100%" stop-color="#4C2F9E"/>
+        </linearGradient>
+        <filter id="boot_toecap_R_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.6"/>
+  </filter>
+      </defs>
+      <path d="M -211.3 -40.8 C -203.3 -74 -87.3 -74 -73.3 -40.8 Q -145.3 -30.8 -211.3 -40.8 Z" fill="url(#boot_toecap_R_tc)" stroke="#FFD23F" stroke-width="2" stroke-linejoin="round"/>
+      <ellipse cx="-133.3" cy="-58" rx="24" ry="7" fill="#FFFFFF" opacity="0.5" filter="url(#boot_toecap_R_sp)"/>
+  </g>
+</svg>

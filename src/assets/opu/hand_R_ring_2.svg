@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="94" viewBox="0 0 70 94" fill="none">
+  <g transform="translate(398.03 1462.25)">
+
+          <defs>
+            <linearGradient id="hand_R_ring_2_fg" x1="-360.68" y1="-1440.97" x2="-364.84" y2="-1390.44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF3E8"/>
+              <stop offset="50%" stop-color="#FFDCC2"/>
+              <stop offset="100%" stop-color="#F5B896"/>
+            </linearGradient>
+            <filter id="hand_R_ring_2_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.4"/>
+  </filter>
+            <clipPath id="hand_R_ring_2_cp"><path d="M -383.38 -1431.52 Q -373.47 -1411.25 -364.84 -1390.44 Q -349.85 -1382.95 -344.59 -1398.87 Q -353.28 -1419.65 -360.68 -1440.97 Q -377.39 -1449.12 -383.38 -1431.52 Z"/></clipPath>
+          </defs>
+          <path d="M -383.38 -1431.52 Q -373.47 -1411.25 -364.84 -1390.44 Q -349.85 -1382.95 -344.59 -1398.87 Q -353.28 -1419.65 -360.68 -1440.97 Q -377.39 -1449.12 -383.38 -1431.52 Z" fill="url(#hand_R_ring_2_fg)" stroke="#C97E63" stroke-width="1.4" stroke-linejoin="round"/>
+          <g clip-path="url(#hand_R_ring_2_cp)">
+            <!-- Soft inter-finger / shadow side shading -->
+            <path d="M -360.68 -1440.97 Q -353.28 -1419.65 -344.59 -1398.87" stroke="#E69E7E" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+            <!-- Glossy highlight on upper-left plane -->
+            <path d="M -374.47 -1430.9 L -359.8 -1396.87" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" opacity="0.52" filter="url(#hand_R_ring_2_sp)"/>
+            <!-- Soft pink blush at fingertip or knuckle + subtle joint fold line -->
+            <circle cx="-354.72" cy="-1394.65" r="11.63" fill="#FF9CA6" opacity="0.18"/>
+                   <path d="M -348.84 -1397.1 Q -353.95 -1392.8 -360.59 -1392.21" stroke="#B86B4E" stroke-width="1.2" stroke-linecap="round" opacity="0.52"/>
+          </g>
+  </g>
+</svg>

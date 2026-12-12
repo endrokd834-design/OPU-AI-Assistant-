@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="983" viewBox="0 0 180 983" fill="none">
+  <g transform="translate(290 3250)">
+
+        <defs>
+          <linearGradient id="hair_side_R_1_hs" x1="0" y1="-3225" x2="0" y2="-2237" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFE3A0"/>
+            <stop offset="42%" stop-color="#F3C77A"/>
+            <stop offset="72%" stop-color="#E3A55A"/>
+            <stop offset="92%" stop-color="#FF6AD5"/>
+            <stop offset="100%" stop-color="#FF3EC0"/>
+          </linearGradient>
+          <filter id="hair_side_R_1_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+        </defs>
+        <path d="M -132 -3225 C -205 -3175 -234 -3023.6 -212 -2855 C -248 -2642 -268 -2479 -224 -2297 C -192 -2382 -184 -2607 -162 -2845 C -152 -2998.6 -152 -3155 -132 -3225 Z" fill="url(#hair_side_R_1_hs)" stroke="#9A6329" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M -178 -3145 C -216 -3008.6 -196 -2637 -226 -2424" stroke="#FFE3A0" stroke-width="6.5" stroke-linecap="round" opacity="0.72" filter="url(#hair_side_R_1_sp)"/>
+  </g>
+</svg>

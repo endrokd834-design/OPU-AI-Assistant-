@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="905" viewBox="0 0 280 905" fill="none">
+  <g transform="translate(270 1681)">
+
+      <defs>
+        <linearGradient id="thigh_R_th" x1="-13.6" y1="-1186" x2="-242.4" y2="-1186" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0E1F7A"/>
+          <stop offset="32%" stop-color="#1B3FB8"/>
+          <stop offset="56%" stop-color="#2D6BFF"/>
+          <stop offset="86%" stop-color="#1B3FB8"/>
+          <stop offset="100%" stop-color="#0E1F7A"/>
+        </linearGradient>
+        <pattern id="thigh_R_nm" width="18" height="15.6" patternUnits="userSpaceOnUse">
+    <path d="M 4.5 0 L 13.5 0 L 18 7.8 L 13.5 15.6 L 4.5 15.6 L 0 7.8 Z" fill="none" stroke="#26F3FF" stroke-width="0.7" opacity="0.24"/>
+    <circle cx="9" cy="7.8" r="0.8" fill="#FFFFFF" opacity="0.204"/>
+  </pattern>
+        <filter id="thigh_R_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+        <filter id="thigh_R_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+        <filter id="thigh_R_rm" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+        <clipPath id="thigh_R_cp"><path d="M -13.6 -1524 C -7.6 -1646 -248.4 -1646 -242.4 -1518 C -248.4 -1266 -192.8 -1096 -178.8 -836 Q -104 -800.8 -29.2 -836 C -15.2 -1091 2.4 -1246 -13.6 -1524 Z"/></clipPath>
+      </defs>
+      <path d="M -13.6 -1524 C -7.6 -1646 -248.4 -1646 -242.4 -1518 C -248.4 -1266 -192.8 -1096 -178.8 -836 Q -104 -800.8 -29.2 -836 C -15.2 -1091 2.4 -1246 -13.6 -1524 Z" fill="url(#thigh_R_th)" stroke="#101B5C" stroke-width="1.6"/>
+      <g clip-path="url(#thigh_R_cp)">
+        <path d="M -13.6 -1524 C -7.6 -1646 -248.4 -1646 -242.4 -1518 C -248.4 -1266 -192.8 -1096 -178.8 -836 Q -104 -800.8 -29.2 -836 C -15.2 -1091 2.4 -1246 -13.6 -1524 Z" fill="url(#thigh_R_nm)"/>
+        <!-- Thigh armor panel plate -->
+        <path d="M -226.4 -1421 L -146 -1391 L -118 -931 L -166.8 -911 Z" fill="#A56BFF" opacity="0.24" stroke="#00F0FF" stroke-width="1.4"/>
+        <!-- Inner-thigh AO shadow -->
+        <path d="M -27.6 -1506 L -41.2 -866" stroke="#080D36" stroke-width="26" stroke-linecap="round" opacity="0.45" filter="url(#thigh_R_ao)"/>
+        <!-- Glossy specular highlight streak -->
+        <path d="M -138 -1451 C -142 -1186 -110 -1001 -106 -891" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.44" filter="url(#thigh_R_sp)"/>
+        <!-- Curved cyan & magenta piping + branching trace -->
+        <path d="M -216.4 -1501 C -228.4 -1226 -168.8 -1071 -156.8 -862" stroke="#00F0FF" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M -204.4 -1481 C -216.4 -1221 -156.8 -1076 -146.8 -868" stroke="#FF3EC0" stroke-width="1.6" stroke-linecap="round" opacity="0.86"/>
+        <path d="M -49.6 -1491 C -55.6 -1186 -53.2 -986 -57.2 -874" stroke="#A56BFF" stroke-width="2.4" stroke-linecap="round" opacity="0.82"/>
+        <!-- Thin cyan rim-light on outer thigh edge -->
+        <path d="M -240.4 -1496 C -246.4 -1246 -188.8 -1106 -176.8 -846" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.68" filter="url(#thigh_R_rm)"/>
+      </g>
+  </g>
+</svg>

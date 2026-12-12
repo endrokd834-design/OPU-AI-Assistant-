@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="135" viewBox="0 0 570 135" fill="none">
+  <g transform="translate(285 2721.8)">
+
+    <defs>
+      <linearGradient id="clavicle_cv" x1="-260" y1="-2662" x2="260" y2="-2662" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#2D6BFF"/>
+        <stop offset="50%" stop-color="#C7B8FF"/>
+        <stop offset="100%" stop-color="#2D6BFF"/>
+      </linearGradient>
+    </defs>
+    <path d="M -258 -2654 C -175 -2702.8 -98 -2698.8 -48 -2684.8 L 48 -2684.8 C 98 -2698.8 175 -2702.8 258 -2654 L 245 -2620 C 168 -2650 92 -2668 0 -2668 C -92 -2668 -168 -2650 -245 -2620 Z" fill="url(#clavicle_cv)" opacity="0.62" stroke="#00F0FF" stroke-width="1.8"/>
+  </g>
+</svg>

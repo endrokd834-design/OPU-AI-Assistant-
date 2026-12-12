@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="304" viewBox="0 0 396 304" fill="none">
+  <g transform="translate(198 3342)">
+
+    <defs>
+      <linearGradient id="headset_band_hb" x1="-170" y1="-3245" x2="170" y2="-3245" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1B3FB8"/>
+        <stop offset="38%" stop-color="#F8FAFC"/>
+        <stop offset="50%" stop-color="#FFFFFF"/>
+        <stop offset="62%" stop-color="#F8FAFC"/>
+        <stop offset="100%" stop-color="#1B3FB8"/>
+      </linearGradient>
+    </defs>
+    <!-- Sleek, slim ergonomic arch resting lightly over voluminous crown -->
+    <path d="M -172 -3071.6 C -172 -3238 -98 -3326 0 -3326 C 98 -3326 172 -3238 172 -3071.6 L 158 -3071.6 C 158 -3228 92 -3308 0 -3308 C -92 -3308 -158 -3228 -158 -3071.6 Z" fill="url(#headset_band_hb)" stroke="#101B5C" stroke-width="1.6"/>
+    <path d="M -165 -3081.6 C -165 -3234 -94 -3318 0 -3318 C 94 -3318 165 -3234 165 -3081.6" stroke="#00F0FF" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>

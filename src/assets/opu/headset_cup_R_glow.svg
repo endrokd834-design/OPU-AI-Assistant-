@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="150" viewBox="0 0 98 150" fill="none">
+  <g transform="translate(226 3121.6)">
+
+      <defs><filter id="headset_cup_R_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+      <g filter="url(#headset_cup_R_glow_f)">
+        <ellipse cx="-174" cy="-3057.6" rx="14" ry="28" fill="none" stroke="#00F0FF" stroke-width="5" opacity="0.9"/>
+        <circle cx="-169" cy="-3005.6" r="9" fill="#26F3FF" opacity="0.82"/>
+      </g>
+  </g>
+</svg>

@@ -1,0 +1,285 @@
+{
+  "name": "sit_gesture_pose",
+  "duration": 2.4,
+  "layer": "gesture",
+  "priority": 8,
+  "blendIn": 0.26,
+  "blendOut": 0.36,
+  "canOverlapWith": [
+    "nod_yes",
+    "explain_open_palm"
+  ],
+  "bones": [
+    "pelvis",
+    "spine",
+    "thigh_L",
+    "thigh_R",
+    "calf_L",
+    "calf_R",
+    "upper_arm_L",
+    "upper_arm_R",
+    "lower_arm_L",
+    "lower_arm_R"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.18,
+    "action": 0.54,
+    "overshoot": 0.65,
+    "settle": 1.95
+  },
+  "tracks": [
+    {
+      "bone": "pelvis",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 4
+        },
+        {
+          "t": 0.56,
+          "angle": -6
+        },
+        {
+          "t": 1.92,
+          "angle": -5
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "spine",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.2,
+          "angle": -3
+        },
+        {
+          "t": 0.58,
+          "angle": 9
+        },
+        {
+          "t": 1.92,
+          "angle": 8
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "thigh_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": -6
+        },
+        {
+          "t": 0.54,
+          "angle": 48,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.92,
+          "angle": 45
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "thigh_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": -6
+        },
+        {
+          "t": 0.54,
+          "angle": 42,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.92,
+          "angle": 40
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "calf_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.2,
+          "angle": 4
+        },
+        {
+          "t": 0.58,
+          "angle": 52
+        },
+        {
+          "t": 1.94,
+          "angle": 48
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "calf_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.2,
+          "angle": 4
+        },
+        {
+          "t": 0.58,
+          "angle": 46
+        },
+        {
+          "t": 1.94,
+          "angle": 44
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.22,
+          "angle": -6
+        },
+        {
+          "t": 0.6,
+          "angle": 14
+        },
+        {
+          "t": 1.94,
+          "angle": 12
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.22,
+          "angle": -6
+        },
+        {
+          "t": 0.6,
+          "angle": 14
+        },
+        {
+          "t": 1.94,
+          "angle": 12
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.24,
+          "angle": 6
+        },
+        {
+          "t": 0.62,
+          "angle": 54
+        },
+        {
+          "t": 1.94,
+          "angle": 50
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.24,
+          "angle": 6
+        },
+        {
+          "t": 0.62,
+          "angle": 54
+        },
+        {
+          "t": 1.94,
+          "angle": 50
+        },
+        {
+          "t": 2.4,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

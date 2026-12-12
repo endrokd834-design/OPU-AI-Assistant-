@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="302" viewBox="0 0 280 302" fill="none">
+  <g transform="translate(277 257)">
+
+        <defs>
+          <linearGradient id="boot_sole_R_sl" x1="0" y1="-52.8" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="48%" stop-color="#BAE6FD"/>
+            <stop offset="100%" stop-color="#1E3A8A"/>
+          </linearGradient>
+        </defs>
+        <path d="M -206.31 -38.8 C -172.3 -52.8 -82.3 -52.8 -28.29 -38.8 L -32.29 -10 C -72.3 2 -182.3 2 -210.31 -10 Z" fill="url(#boot_sole_R_sl)" stroke="#101B5C" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M -198.31 -16 Q -153.3 -10 -111.3 -18" stroke="#26F3FF" stroke-width="4.5" stroke-linecap="round"/>
+        <ellipse cx="-84" cy="-22" rx="10" ry="5" fill="#FF3EC0" stroke="#FFFFFF" stroke-width="1"/>
+        <path d="M -175.3 -4 L -165.3 -4 M -143.3 -3 L -131.3 -3 M -109.3 -3 L -97.3 -3 M -79.3 -4 L -69.3 -4" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

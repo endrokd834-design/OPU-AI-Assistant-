@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="363" height="512" viewBox="0 0 363 512" fill="none">
+  <g transform="translate(413 1697.2)">
+
+      <defs><filter id="gown_front_R_2_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+      <g filter="url(#gown_front_R_2_glow_f)">
+        <path d="M -272 -1645.2 Q -327.5 -1452.6 -355 -1260" stroke="#26F3FF" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+        <path d="M -108 -1645.2 Q -132.5 -1452.6 -185 -1260" stroke="#FF3EC0" stroke-width="3" stroke-linecap="round" opacity="0.68"/>
+        
+        <path d="M -252 -1503.6 Q -249.36 -1495.24 -241 -1492.6 Q -249.36 -1489.96 -252 -1481.6 Q -254.64 -1489.96 -263 -1492.6 Q -254.64 -1495.24 -252 -1503.6 Z" fill="#FFFFFF" opacity="0.88"/>
+      </g>
+  </g>
+</svg>

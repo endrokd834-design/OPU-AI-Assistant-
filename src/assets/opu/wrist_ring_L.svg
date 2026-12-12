@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="100" viewBox="0 0 132 100" fill="none">
+  <g transform="translate(-296 1730)">
+
+      <defs>
+        <linearGradient id="wrist_ring_L_br" x1="318" y1="-1692" x2="406" y2="-1662" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0E1F7A"/>
+          <stop offset="35%" stop-color="#2D6BFF"/>
+          <stop offset="68%" stop-color="#1B3FB8"/>
+          <stop offset="100%" stop-color="#0E1F7A"/>
+        </linearGradient>
+        <filter id="wrist_ring_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.8"/>
+  </filter>
+      </defs>
+      <!-- Sculpted tapered bracer cuff wrapping wrist -->
+      <path d="M 320 -1712 C 344 -1704 380 -1704 404 -1712 L 406 -1658 C 380 -1648 344 -1648 318 -1658 Z" fill="url(#wrist_ring_L_br)" stroke="#FFD23F" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Glowing cyan neon ring around cuff -->
+      <path d="M 319 -1684 Q 362 -1674 405 -1684" stroke="#00F0FF" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 321 -1662 Q 362 -1652 403 -1662" stroke="#9B5CFF" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Glossy highlight streak on bracer -->
+      <path d="M 338 -1702 L 344 -1664" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.52" filter="url(#wrist_ring_L_sp)"/>
+      <!-- Violet crystal gem + coral-orange & lime-mint indicator dots -->
+      <ellipse cx="362" cy="-1682" rx="12" ry="9" fill="#A56BFF" stroke="#00F0FF" stroke-width="1.8"/>
+      <circle cx="338" cy="-1686" r="3.4" fill="#FF7A45" stroke="#FFFFFF" stroke-width="0.9"/>
+      <circle cx="386" cy="-1686" r="3.4" fill="#3DFFA2" stroke="#FFFFFF" stroke-width="0.9"/>
+  </g>
+</svg>

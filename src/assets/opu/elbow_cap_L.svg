@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" fill="none">
+  <g transform="translate(-299 2134.2)">
+
+      <defs>
+        <radialGradient id="elbow_cap_L_ec" cx="364" cy="-2071.2" r="57.2" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#F2ECFF"/>
+          <stop offset="48%" stop-color="#A56BFF"/>
+          <stop offset="100%" stop-color="#3B2378"/>
+        </radialGradient>
+        <filter id="elbow_cap_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+      </defs>
+      <circle cx="374" cy="-2059.2" r="44.62" fill="url(#elbow_cap_L_ec)" stroke="#FFD23F" stroke-width="2"/>
+      <circle cx="374" cy="-2059.2" r="25.17" fill="#0E1F7A" stroke="#00F0FF" stroke-width="2.2"/>
+      <circle cx="374" cy="-2059.2" r="13.73" fill="#26F3FF"/>
+      <ellipse cx="364" cy="-2075.2" rx="14" ry="7" fill="#FFFFFF" opacity="0.6" filter="url(#elbow_cap_L_sp)"/>
+  </g>
+</svg>

@@ -1,0 +1,153 @@
+{
+  "name": "spin_slow",
+  "duration": 2.6,
+  "layer": "gesture",
+  "priority": 9,
+  "blendIn": 0.22,
+  "blendOut": 0.32,
+  "canOverlapWith": [],
+  "bones": [
+    "pelvis",
+    "upper_arm_L",
+    "upper_arm_R",
+    "lower_arm_L",
+    "lower_arm_R"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.18,
+    "action": 0.45,
+    "overshoot": 2.2,
+    "settle": 2.45
+  },
+  "special": {
+    "spin360": true
+  },
+  "tracks": [
+    {
+      "bone": "pelvis",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": -5
+        },
+        {
+          "t": 0.65,
+          "angle": 6
+        },
+        {
+          "t": 1.95,
+          "angle": -5
+        },
+        {
+          "t": 2.6,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": 6
+        },
+        {
+          "t": 0.46,
+          "angle": -34
+        },
+        {
+          "t": 2.1,
+          "angle": -30
+        },
+        {
+          "t": 2.6,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": 6
+        },
+        {
+          "t": 0.46,
+          "angle": -34
+        },
+        {
+          "t": 2.1,
+          "angle": -30
+        },
+        {
+          "t": 2.6,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.2,
+          "angle": 4
+        },
+        {
+          "t": 0.5,
+          "angle": 36
+        },
+        {
+          "t": 2.12,
+          "angle": 32
+        },
+        {
+          "t": 2.6,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.2,
+          "angle": 4
+        },
+        {
+          "t": 0.5,
+          "angle": 36
+        },
+        {
+          "t": 2.12,
+          "angle": 32
+        },
+        {
+          "t": 2.6,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

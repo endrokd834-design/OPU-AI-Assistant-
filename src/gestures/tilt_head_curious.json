@@ -1,0 +1,86 @@
+{
+  "name": "tilt_head_curious",
+  "duration": 1.6,
+  "layer": "gesture",
+  "priority": 4,
+  "blendIn": 0.18,
+  "blendOut": 0.28,
+  "canOverlapWith": [
+    "wave",
+    "point_left",
+    "point_right",
+    "shrug"
+  ],
+  "bones": [
+    "neck",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.12,
+    "action": 0.38,
+    "overshoot": 0.48,
+    "settle": 1.3
+  },
+  "special": {
+    "eyesWiden": 0.18
+  },
+  "tracks": [
+    {
+      "bone": "neck",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.12,
+          "angle": -3
+        },
+        {
+          "t": 0.38,
+          "angle": 9,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.26,
+          "angle": 8
+        },
+        {
+          "t": 1.6,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.15,
+          "angle": -4
+        },
+        {
+          "t": 0.42,
+          "angle": 13,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 0.52,
+          "angle": 10
+        },
+        {
+          "t": 1.28,
+          "angle": 10
+        },
+        {
+          "t": 1.6,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

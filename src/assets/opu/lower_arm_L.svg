@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="502" viewBox="0 0 185 502" fill="none">
+  <g transform="translate(-280 2127.2)">
+
+        <defs>
+          <linearGradient id="lower_arm_L_fa" x1="329" y1="-2059.2" x2="407" y2="-1672" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#2D6BFF"/>
+            <stop offset="52%" stop-color="#1B3FB8"/>
+            <stop offset="100%" stop-color="#0E1F7A"/>
+          </linearGradient>
+          <linearGradient id="lower_arm_L_gd" x1="362" y1="-1945.6" x2="402" y2="-1785.6" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ECE6FF"/>
+            <stop offset="48%" stop-color="#A56BFF"/>
+            <stop offset="100%" stop-color="#4E349E"/>
+          </linearGradient>
+          <pattern id="lower_arm_L_cw" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+    <rect x="0" y="0" width="6" height="12" fill="#0A144D" opacity="0.24"/>
+    <rect x="6" y="0" width="6" height="6" fill="#5CA8FF" opacity="0.16799999999999998"/>
+    <line x1="0" y1="0" x2="12" y2="0" stroke="#26F3FF" stroke-width="0.6" opacity="0.156"/>
+  </pattern>
+          <filter id="lower_arm_L_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+          <filter id="lower_arm_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+          <clipPath id="lower_arm_L_cp"><path d="M 321.23 -2060.84 Q 321.02 -1867.06 324.62 -1673.16 Q 361.18 -1645.61 399.38 -1670.84 Q 412.16 -1864.23 426.77 -2057.56 Q 375.09 -2094.38 321.23 -2060.84 Z"/></clipPath>
+        </defs>
+        <path d="M 321.23 -2060.84 Q 321.02 -1867.06 324.62 -1673.16 Q 361.18 -1645.61 399.38 -1670.84 Q 412.16 -1864.23 426.77 -2057.56 Q 375.09 -2094.38 321.23 -2060.84 Z" fill="url(#lower_arm_L_fa)" stroke="#101B5C" stroke-width="1.6" stroke-linejoin="round"/>
+        <g clip-path="url(#lower_arm_L_cp)">
+          <path d="M 321.23 -2060.84 Q 321.02 -1867.06 324.62 -1673.16 Q 361.18 -1645.61 399.38 -1670.84 Q 412.16 -1864.23 426.77 -2057.56 Q 375.09 -2094.38 321.23 -2060.84 Z" fill="url(#lower_arm_L_cw)"/>
+          <path d="M 344 -2034.2 L 338 -1690" stroke="#080D36" stroke-width="22" stroke-linecap="round" opacity="0.45" filter="url(#lower_arm_L_ao)"/>
+          <path d="M 386 -2027.2 L 372 -1707" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.52" filter="url(#lower_arm_L_sp)"/>
+          <!-- Sculpted forearm guard + violet gem -->
+          <path d="M 370 -1943.6 L 404 -1920.6 L 400 -1797.6 L 368 -1813.6 Z" fill="url(#lower_arm_L_gd)" stroke="#00F0FF" stroke-width="1.6" opacity="0.88"/>
+          <path d="M 386 -1883.6 L 395 -1865.6 L 386 -1847.6 L 377 -1865.6 Z" fill="#A56BFF" stroke="#FFFFFF" stroke-width="1.2"/>
+          <path d="M 398 -2037.2 C 404 -1865.6 384 -1707 380 -1684" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+        </g>
+  </g>
+</svg>

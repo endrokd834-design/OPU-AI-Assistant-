@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="112" viewBox="0 0 148 112" fill="none">
+  <g transform="translate(-288 1736)">
+
+      <defs><filter id="wrist_ring_L_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+      <g filter="url(#wrist_ring_L_glow_f)">
+        <path d="M 319 -1684 Q 362 -1674 405 -1684" stroke="#00F0FF" stroke-width="6" stroke-linecap="round" opacity="0.88"/>
+        <circle cx="362" cy="-1682" r="10" fill="#A56BFF" opacity="0.82"/>
+      </g>
+  </g>
+</svg>

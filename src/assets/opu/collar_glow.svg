@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="141" viewBox="0 0 310 141" fill="none">
+  <g transform="translate(155 2782.4)">
+
+    <defs><filter id="collar_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+    <g filter="url(#collar_glow_f)">
+      <path d="M -109.6 -2754.4 C -64 -2728.4 -20 -2724.4 -6 -2720.4 L 0 -2668 L 6 -2720.4 C 20 -2724.4 64 -2728.4 109.6 -2754.4" stroke="#00F0FF" stroke-width="4.8" stroke-linecap="round" opacity="0.88"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="57" viewBox="0 0 110 57" fill="none">
+  <g transform="translate(128 3098.6)">
+
+      <defs><filter id="upper_lid_R_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter></defs>
+      <path d="M -24 -3055.6 C -46 -3089.6 -98 -3088.6 -122 -3057.6 C -98 -3069.6 -48 -3069.6 -24 -3055.6 Z" fill="#1E1B4B" opacity="0.26" filter="url(#upper_lid_R_ao)"/>
+  </g>
+</svg>

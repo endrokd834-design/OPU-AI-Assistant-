@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3530" viewBox="0 0 1440 3530" fill="none">
+  <g transform="translate(720 3440)">
+
+    <defs>
+      <radialGradient id="background_glow_bg" cx="0" cy="-1860" r="1600" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#2D6BFF" stop-opacity="0.22"/>
+        <stop offset="46%" stop-color="#A56BFF" stop-opacity="0.14"/>
+        <stop offset="78%" stop-color="#26F3FF" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <ellipse cx="0" cy="-1860" rx="680" ry="1560" fill="url(#background_glow_bg)"/>
+  </g>
+</svg>

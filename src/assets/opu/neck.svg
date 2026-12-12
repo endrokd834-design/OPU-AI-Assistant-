@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="285" viewBox="0 0 510 285" fill="none">
+  <g transform="translate(255 2911.4)">
+
+    <defs>
+      <linearGradient id="neck_sk" x1="0" y1="-2886.4" x2="0" y2="-2662" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#E8A286"/>
+        <stop offset="38%" stop-color="#FFDCC2"/>
+        <stop offset="100%" stop-color="#F5B896"/>
+      </linearGradient>
+      <radialGradient id="neck_jsh" cx="0" cy="-2852" r="88" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#BD7358" stop-opacity="0.72"/>
+        <stop offset="68%" stop-color="#E59B82" stop-opacity="0.24"/>
+        <stop offset="100%" stop-color="#FFDCC2" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <path d="M -77 -2886.4 C -73 -2835 -92.93 -2766.8 -105.6 -2736.8 L -228.8 -2656 L 228.8 -2656 L 105.6 -2736.8 C 92.93 -2766.8 73 -2835 77 -2886.4 Z" fill="url(#neck_sk)" stroke="#C97E63" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="-2850" rx="74" ry="38" fill="url(#neck_jsh)"/>
+  </g>
+</svg>

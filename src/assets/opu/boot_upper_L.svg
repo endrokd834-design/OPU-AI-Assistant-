@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="302" viewBox="0 0 280 302" fill="none">
+  <g transform="translate(3 257)">
+
+        <defs>
+          <linearGradient id="boot_upper_L_up" x1="55.33" y1="-172" x2="208.61" y2="-35" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#2D6BFF"/>
+            <stop offset="56%" stop-color="#1B3FB8"/>
+            <stop offset="100%" stop-color="#0E1F7A"/>
+          </linearGradient>
+          <filter id="boot_upper_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.8"/>
+  </filter>
+        </defs>
+        <path d="M 55.33 -180 L 168.67 -180 L 180.67 -82 C 222.61 -62 220.61 -40 208.61 -40.8 Q 127.3 -30.8 45.99 -40.8 C 35.99 -40 55.33 -65 55.33 -180 Z" fill="url(#boot_upper_L_up)" stroke="#101B5C" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M 130 -144 C 166 -96 203.3 -68 203.3 -38.8 L 155.3 -34.8 C 132 -68 124 -120 130 -144 Z" fill="#A56BFF" opacity="0.78" stroke="#00F0FF" stroke-width="1.5"/>
+        <path d="M 104 -128 C 131.3 -78 155.3 -58 171.3 -48" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.58" filter="url(#boot_upper_L_sp)"/>
+        <path d="M 171.3 -82 Q 172.74 -77.44 177.3 -76 Q 172.74 -74.56 171.3 -70 Q 169.86 -74.56 165.3 -76 Q 169.86 -77.44 171.3 -82 Z" fill="#FFFFFF" opacity="0.92"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="78" viewBox="0 0 110 78" fill="none">
+  <g transform="translate(150 3035.6)">
+
+      <defs>
+        <radialGradient id="blush_R_bl" cx="-94" cy="-2997.6" r="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FF7896" stop-opacity="0.52"/>
+          <stop offset="100%" stop-color="#FF7896" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="-94" cy="-2997.6" rx="42" ry="20" fill="url(#blush_R_bl)"/>
+  </g>
+</svg>

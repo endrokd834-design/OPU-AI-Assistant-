@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="1856" viewBox="0 0 550 1856" fill="none">
+  <g transform="translate(275 2662)">
+
+    <defs>
+      <linearGradient id="suit_sheen_ir" x1="-220" y1="-2582" x2="220" y2="-936" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#26F3FF" stop-opacity="0"/>
+        <stop offset="28%" stop-color="#26F3FF" stop-opacity="0.22"/>
+        <stop offset="46%" stop-color="#A56BFF" stop-opacity="0.24"/>
+        <stop offset="62%" stop-color="#FF3EC0" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#26F3FF" stop-opacity="0"/>
+      </linearGradient>
+      <filter id="suit_sheen_bl" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="8"/>
+  </filter>
+      <clipPath id="suit_sheen_cp">
+        <path d="M -98 -2720.8
+    C -156 -2714.8 -264 -2674 -286 -2640
+    C -268 -2554 -231 -2477 -231 -2424
+    C -213 -2307 -166.4 -2120 -158.4 -1962.4
+    Q 0 -1940.4 158.4 -1962.4
+    C 166.4 -2120 213 -2307 231 -2424
+    C 231 -2477 268 -2554 286 -2640
+    C 264 -2674 156 -2714.8 98 -2720.8
+    Q 0 -2688.8 -98 -2720.8 Z"/>
+        <path d="M -158.4 -1955
+    C -204.4 -1845 -242 -1720 -242 -1660
+    C -242 -1596 -158.4 -1570 -61.6 -1576
+    L 0 -1580 L 61.6 -1576
+    C 158.4 -1570 242 -1596 242 -1660
+    C 242 -1720 204.4 -1845 158.4 -1955 Z"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#suit_sheen_cp)" filter="url(#suit_sheen_bl)">
+      <path d="M -260 -1840 L -120 -1720 L 250 -2582 L 120 -2682 Z" fill="url(#suit_sheen_ir)" opacity="0.85"/>
+    </g>
+  </g>
+</svg>

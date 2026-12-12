@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="118" viewBox="0 0 62 118" fill="none">
+  <g transform="translate(373 1520)">
+
+          <defs>
+            <linearGradient id="hand_R_middle_1_fg" x1="-333.08" y1="-1495.91" x2="-350.77" y2="-1426.26" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF3E8"/>
+              <stop offset="50%" stop-color="#FFDCC2"/>
+              <stop offset="100%" stop-color="#F5B896"/>
+            </linearGradient>
+            <filter id="hand_R_middle_1_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.4"/>
+  </filter>
+            <clipPath id="hand_R_middle_1_cp"><path d="M -360.92 -1492.09 Q -355.04 -1459.29 -350.77 -1426.26 Q -335.97 -1413.5 -325.16 -1429.77 Q -329.92 -1462.73 -333.08 -1495.91 Q -349.14 -1509.59 -360.92 -1492.09 Z"/></clipPath>
+          </defs>
+          <path d="M -360.92 -1492.09 Q -355.04 -1459.29 -350.77 -1426.26 Q -335.97 -1413.5 -325.16 -1429.77 Q -329.92 -1462.73 -333.08 -1495.91 Q -349.14 -1509.59 -360.92 -1492.09 Z" fill="url(#hand_R_middle_1_fg)" stroke="#C97E63" stroke-width="1.4" stroke-linejoin="round"/>
+          <g clip-path="url(#hand_R_middle_1_cp)">
+            <!-- Soft inter-finger / shadow side shading -->
+            <path d="M -333.08 -1495.91 Q -329.92 -1462.73 -325.16 -1429.77" stroke="#E69E7E" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+            <!-- Glossy highlight on upper-left plane -->
+            <path d="M -351.33 -1489.37 L -342.99 -1431.37" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" opacity="0.52" filter="url(#hand_R_middle_1_sp)"/>
+            <!-- Soft pink blush at fingertip or knuckle + subtle joint fold line -->
+            <circle cx="-337.96" cy="-1428.02" r="13.7" fill="#FF9CA6" opacity="0.18"/>
+                   <path d="M -330.53 -1429.04 Q -337.69 -1426.04 -345.39 -1427" stroke="#B86B4E" stroke-width="1.2" stroke-linecap="round" opacity="0.52"/>
+          </g>
+  </g>
+</svg>

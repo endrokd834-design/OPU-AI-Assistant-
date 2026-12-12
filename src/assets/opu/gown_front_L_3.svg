@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="480" viewBox="0 0 308 480" fill="none">
+  <g transform="translate(-142 1327.2)">
+
+      <defs>
+        <linearGradient id="gown_front_L_3_g" x1="0" y1="-1970" x2="0" y2="-902" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#A56BFF" stop-opacity="0.82"/>
+          <stop offset="38%" stop-color="#FF3EC0" stop-opacity="0.72"/>
+          <stop offset="72%" stop-color="#3D7BFF" stop-opacity="0.68"/>
+          <stop offset="100%" stop-color="#26F3FF" stop-opacity="0.66"/>
+        </linearGradient>
+        <linearGradient id="gown_front_L_3_fd" x1="142" y1="0" x2="450" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFE6F7" stop-opacity="0.28"/>
+          <stop offset="50%" stop-color="#A56BFF" stop-opacity="0.06"/>
+          <stop offset="100%" stop-color="#FFE6F7" stop-opacity="0.28"/>
+        </linearGradient>
+        <pattern id="gown_front_L_3_st" width="110" height="110" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="18" r="1.4" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="34" cy="11" r="0.9" fill="#26F3FF" opacity="0.88"/>
+    <circle cx="58" cy="24" r="1.7" fill="#FF6AD5" opacity="0.85"/>
+    <circle cx="88" cy="14" r="1.1" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="101" cy="37" r="1.5" fill="#26F3FF" opacity="0.9"/>
+    <circle cx="23" cy="46" r="1.2" fill="#FF6AD5" opacity="0.82"/>
+    <circle cx="47" cy="54" r="0.8" fill="#FFFFFF" opacity="0.78"/>
+    <circle cx="72" cy="43" r="1.6" fill="#FFFFFF" opacity="0.94"/>
+    <circle cx="93" cy="66" r="1.0" fill="#FF6AD5" opacity="0.85"/>
+    <circle cx="14" cy="78" r="1.8" fill="#26F3FF" opacity="0.9"/>
+    <circle cx="39" cy="84" r="1.1" fill="#FFFFFF" opacity="0.82"/>
+    <circle cx="64" cy="76" r="1.3" fill="#FF6AD5" opacity="0.88"/>
+    <circle cx="82" cy="94" r="1.5" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="104" cy="99" r="0.9" fill="#26F3FF" opacity="0.85"/>
+    <circle cx="28" cy="102" r="1.2" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="51" cy="98" r="1.4" fill="#26F3FF" opacity="0.86"/>
+    <circle cx="6" cy="55" r="1.0" fill="#FFFFFF" opacity="0.75"/>
+    <circle cx="76" cy="68" r="0.9" fill="#26F3FF" opacity="0.8"/>
+  </pattern>
+        <filter id="gown_front_L_3_nb" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="14"/>
+  </filter>
+        <clipPath id="gown_front_L_3_cp"><path d="M 180 -1295.2 L 350 -1295.2 Q 395 -1162.6 412 -902 Q 388.75 -916 365.5 -966 Q 342.25 -980 319 -1030 Q 295.75 -1044 272.5 -1094 Q 249.25 -1108 226 -1158 Q 189 -1162.6 180 -1295.2 Z"/></clipPath>
+      </defs>
+      <path d="M 180 -1295.2 L 350 -1295.2 Q 395 -1162.6 412 -902 Q 388.75 -916 365.5 -966 Q 342.25 -980 319 -1030 Q 295.75 -1044 272.5 -1094 Q 249.25 -1108 226 -1158 Q 189 -1162.6 180 -1295.2 Z" fill="url(#gown_front_L_3_g)" stroke="#26F3FF" stroke-width="1.8" stroke-linejoin="round"/>
+      <g clip-path="url(#gown_front_L_3_cp)">
+        <!-- Soft nebula clouds -->
+        <ellipse cx="264" cy="-1197.6" rx="95" ry="125" fill="#FF3EC0" opacity="0.34" filter="url(#gown_front_L_3_nb)"/>
+        <ellipse cx="326" cy="-1117.6" rx="85" ry="110" fill="#26F3FF" opacity="0.26" filter="url(#gown_front_L_3_nb)"/>
+        <!-- Lighter pink-white fold lining & soft curved folds -->
+        <path d="M 180 -1295.2 L 350 -1295.2 Q 395 -1162.6 412 -902 Q 388.75 -916 365.5 -966 Q 342.25 -980 319 -1030 Q 295.75 -1044 272.5 -1094 Q 249.25 -1108 226 -1158 Q 189 -1162.6 180 -1295.2 Z" fill="url(#gown_front_L_3_fd)"/>
+        <path d="M 234.4 -1287.2 Q 268 -1162.6 285.52 -1038 M 295.6 -1287.2 Q 316 -1162.6 352.48 -1038" stroke="#FFE6F7" stroke-width="2" stroke-linecap="round" opacity="0.44"/>
+        <!-- Dense galaxy starfield -->
+        <rect x="142" y="-1327.2" width="308" height="479.2" fill="url(#gown_front_L_3_st)"/>
+        <path d="M 270 -1212.1 Q 272.28 -1204.88 279.5 -1202.6 Q 272.28 -1200.32 270 -1193.1 Q 267.72 -1200.32 260.5 -1202.6 Q 267.72 -1204.88 270 -1212.1 Z" fill="#FFFFFF" opacity="0.94"/>
+        <path d="M 320 -1122.1 Q 321.8 -1116.4 327.5 -1114.6 Q 321.8 -1112.8 320 -1107.1 Q 318.2 -1112.8 312.5 -1114.6 Q 318.2 -1116.4 320 -1122.1 Z" fill="#26F3FF" opacity="0.9"/>
+        
+        <path d="M 412 -902 Q 388.75 -916 365.5 -966 Q 342.25 -980 319 -1030 Q 295.75 -1044 272.5 -1094 Q 249.25 -1108 226 -1158" stroke="#26F3FF" stroke-width="2.2" fill="none" opacity="0.92"/>
+        <path d="M 412 -912 L 226 -1168" stroke="#FFE6F7" stroke-width="1.4" stroke-dasharray="5 6" opacity="0.68"/>
+        <circle cx="388.75" cy="-926" r="2.2" fill="#FFFFFF" opacity="0.88"/><circle cx="342.25" cy="-990" r="2.2" fill="#FFFFFF" opacity="0.88"/><circle cx="295.75" cy="-1054" r="2.2" fill="#FFFFFF" opacity="0.88"/><circle cx="249.25" cy="-1118" r="2.2" fill="#FFFFFF" opacity="0.88"/>
+      </g>
+  </g>
+</svg>

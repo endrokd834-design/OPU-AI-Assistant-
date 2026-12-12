@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="147" viewBox="0 0 370 147" fill="none">
+  <g transform="translate(185 3105.6)">
+
+      <defs>
+        <linearGradient id="hair_front_bangs_3_hb" x1="0" y1="-3320" x2="0" y2="-2973.6" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFE3A0"/>
+          <stop offset="56%" stop-color="#F3C77A"/>
+          <stop offset="100%" stop-color="#C98F4A"/>
+        </linearGradient>
+        <filter id="hair_front_bangs_3_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+      </defs>
+      <path d="M -154 -3077.6 C -166 -3037.6 -152 -2989.6 -134 -2971.6 C -144 -3009.6 -144 -3049.6 -136 -3091.6 Z M 154 -3077.6 C 166 -3037.6 152 -2989.6 134 -2971.6 C 144 -3009.6 144 -3049.6 136 -3091.6 Z" fill="url(#hair_front_bangs_3_hb)" stroke="#9A6329" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M -148 -3051.6 L -144 -3001.6 M 148 -3051.6 L 144 -3001.6" stroke="#FFFBEB" stroke-width="6" stroke-linecap="round" opacity="0.72" filter="url(#hair_front_bangs_3_sp)"/>
+  </g>
+</svg>

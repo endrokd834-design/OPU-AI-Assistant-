@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="318" viewBox="0 0 222 318" fill="none">
+  <g transform="translate(-70 1767)">
+
+      <defs>
+        <linearGradient id="hip_plate_L_hp" x1="110" y1="-1737" x2="255" y2="-1489" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E6DDFF"/>
+          <stop offset="42%" stop-color="#A56BFF"/>
+          <stop offset="100%" stop-color="#2D6BFF"/>
+        </linearGradient>
+        <filter id="hip_plate_L_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+      </defs>
+      <path d="M 134 -1744 C 214 -1717 256 -1657 262 -1498 C 216 -1476 152 -1522 98 -1586 C 112 -1684 124 -1717 134 -1744 Z" fill="url(#hip_plate_L_hp)" stroke="#00F0FF" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 142 -1710 C 195 -1666 226 -1554 238 -1512" stroke="#FFD23F" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 152 -1714 L 228 -1559" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45" filter="url(#hip_plate_L_sp)"/>
+  </g>
+</svg>

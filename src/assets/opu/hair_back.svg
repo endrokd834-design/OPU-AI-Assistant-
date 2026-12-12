@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1798" viewBox="0 0 960 1798" fill="none">
+  <g transform="translate(480 3375)">
+
+    <defs>
+      <linearGradient id="hair_back_base" x1="0" y1="-3310" x2="0" y2="-1617" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FFE3A0"/>
+        <stop offset="32%" stop-color="#F3C77A"/>
+        <stop offset="62%" stop-color="#E3A55A"/>
+        <stop offset="84%" stop-color="#FF6AD5"/>
+        <stop offset="100%" stop-color="#FF3EC0"/>
+      </linearGradient>
+      <linearGradient id="hair_back_sh" x1="0" y1="-3300" x2="0" y2="-1617" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#C98F4A"/>
+        <stop offset="55%" stop-color="#A6673A"/>
+        <stop offset="85%" stop-color="#B83B92"/>
+        <stop offset="100%" stop-color="#8B1D74"/>
+      </linearGradient>
+      <filter id="hair_back_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2.5"/>
+  </filter>
+    </defs>
+    <!-- Deep under-curls shadow silhouette -->
+    <path d="M -188 -3265 C -335 -3185 -392 -2965 -352 -2504 C -428 -2282 -388 -2100 -422 -1915 C -365 -1662 -325 -1597 -285 -1662 C -250 -1607 -215 -1935 -185 -2035 C -155 -1915 -110 -1637 -58 -1610 C -22 -1687 -8 -1935 0 -2005 C 8 -1935 22 -1687 58 -1610 C 110 -1637 155 -1915 185 -2035 C 215 -1935 250 -1607 285 -1662 C 325 -1597 365 -1662 422 -1915 C 388 -2100 428 -2282 352 -2504 C 392 -2965 335 -3185 188 -3265 Z" fill="url(#hair_back_sh)" stroke="#9A6329" stroke-width="1.6"/>
+    <!-- Voluminous overlapping S-wave golden locks transitioning to glowing pink tips -->
+    <path d="M -180 -3282 C -315 -3195 -368 -2990 -325 -2484 C -395 -2302 -345 -2115 -388 -1935 C -332 -1690 -288 -1627 -252 -1895 C -232 -1815 -198 -1955 -178 -2055 C -152 -1938 -112 -1682 -68 -1644 C -44 -1845 -28 -1970 0 -2025 C 28 -1970 44 -1845 68 -1644 C 112 -1682 152 -1938 178 -2055 C 198 -1955 232 -1815 252 -1895 C 288 -1627 332 -1690 388 -1935 C 345 -2115 395 -2302 325 -2484 C 368 -2990 315 -3195 180 -3282 C 102 -3326 -102 -3326 -180 -3282 Z" fill="url(#hair_back_base)" stroke="#9A6329" stroke-width="1.6"/>
+    <!-- S-curve lock ribs & silky glossy golden highlight waves -->
+    <path d="M -275 -3135 C -348 -2687 -268 -2419 -342 -2100 C -382 -1995 -310 -1885 -325 -1657" stroke="#FFE3A0" stroke-width="10" stroke-linecap="round" opacity="0.65" filter="url(#hair_back_sp)"/>
+    <path d="M 275 -3135 C 348 -2687 268 -2419 342 -2100 C 382 -1995 310 -1885 325 -1657" stroke="#FFE3A0" stroke-width="10" stroke-linecap="round" opacity="0.65" filter="url(#hair_back_sp)"/>
+    <path d="M -225 -2602 C -265 -2347 -205 -2075 -242 -1915 M 225 -2602 C 265 -2347 205 -2075 242 -1915" stroke="#C98F4A" stroke-width="4" stroke-linecap="round" opacity="0.62"/>
+  </g>
+</svg>

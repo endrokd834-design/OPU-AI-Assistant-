@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="118" viewBox="0 0 172 118" fill="none">
+  <g transform="translate(-304 1798)">
+
+        <defs><filter id="wrist_band_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+        <g filter="url(#wrist_band_glow_f)">
+          <path d="M 396 -1742 L 454 -1776 L 464 -1724 L 404 -1704 Z" fill="#00F0FF" opacity="0.52"/>
+          <circle cx="364" cy="-1736" r="9" fill="#00F0FF" opacity="0.9"/>
+        </g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1683" viewBox="0 0 920 1683" fill="none">
+  <g transform="translate(460 3260)">
+
+    <defs><filter id="hair_tip_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="14" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+    <g filter="url(#hair_tip_glow_f)">
+      <path d="M -395 -1945 C -355 -1660 -305 -1627 -265 -1684 C -235 -1624 -205 -1945 -180 -1990" stroke="#FF6AD5" stroke-width="14" stroke-linecap="round" opacity="0.76"/>
+      <path d="M 395 -1945 C 355 -1660 305 -1627 265 -1684 C 235 -1624 205 -1945 180 -1990" stroke="#FF6AD5" stroke-width="14" stroke-linecap="round" opacity="0.76"/>
+      <path d="M -185 -3107.6 Q -182.84 -3100.76 -176 -3098.6 Q -182.84 -3096.44 -185 -3089.6 Q -187.16 -3096.44 -194 -3098.6 Q -187.16 -3100.76 -185 -3107.6 Z" fill="#26F3FF" opacity="0.9"/>
+      <path d="M 185 -3107.6 Q 187.16 -3100.76 194 -3098.6 Q 187.16 -3096.44 185 -3089.6 Q 182.84 -3096.44 176 -3098.6 Q 182.84 -3100.76 185 -3107.6 Z" fill="#26F3FF" opacity="0.9"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,140 @@
+{
+  "name": "hair_tuck",
+  "duration": 1.9,
+  "layer": "gesture",
+  "priority": 6,
+  "blendIn": 0.2,
+  "blendOut": 0.3,
+  "canOverlapWith": [
+    "tilt_head_curious"
+  ],
+  "bones": [
+    "upper_arm_L",
+    "lower_arm_L",
+    "hand_L",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.14,
+    "action": 0.44,
+    "overshoot": 0.54,
+    "settle": 1.52
+  },
+  "zPresets": [
+    {
+      "t": 0.08,
+      "bone": "upper_arm_L",
+      "preset": "arm_front"
+    },
+    {
+      "t": 1.78,
+      "bone": "upper_arm_L",
+      "preset": "arm_default"
+    }
+  ],
+  "tracks": [
+    {
+      "bone": "upper_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": 6
+        },
+        {
+          "t": 0.44,
+          "angle": -44,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.5,
+          "angle": -40
+        },
+        {
+          "t": 1.9,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 8
+        },
+        {
+          "t": 0.48,
+          "angle": 126,
+          "ease": "easeOutBack"
+        },
+        {
+          "t": 1.52,
+          "angle": 120
+        },
+        {
+          "t": 1.9,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "hand_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.22,
+          "angle": -8
+        },
+        {
+          "t": 0.52,
+          "angle": 22
+        },
+        {
+          "t": 1.54,
+          "angle": 18
+        },
+        {
+          "t": 1.9,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": 2
+        },
+        {
+          "t": 0.46,
+          "angle": -8
+        },
+        {
+          "t": 1.5,
+          "angle": -7
+        },
+        {
+          "t": 1.9,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

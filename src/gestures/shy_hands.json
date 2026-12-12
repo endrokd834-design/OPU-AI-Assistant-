@@ -1,0 +1,224 @@
+{
+  "name": "shy_hands",
+  "duration": 2.1,
+  "layer": "gesture",
+  "priority": 7,
+  "blendIn": 0.2,
+  "blendOut": 0.3,
+  "canOverlapWith": [],
+  "bones": [
+    "clavicle_L",
+    "clavicle_R",
+    "upper_arm_L",
+    "upper_arm_R",
+    "lower_arm_L",
+    "lower_arm_R",
+    "head"
+  ],
+  "loop": false,
+  "phases": {
+    "anticipation": 0.14,
+    "action": 0.44,
+    "overshoot": 0.54,
+    "settle": 1.7
+  },
+  "zPresets": [
+    {
+      "t": 0.08,
+      "bone": "upper_arm_L",
+      "preset": "arm_front"
+    },
+    {
+      "t": 0.08,
+      "bone": "upper_arm_R",
+      "preset": "arm_front"
+    },
+    {
+      "t": 1.96,
+      "bone": "upper_arm_L",
+      "preset": "arm_default"
+    },
+    {
+      "t": 1.96,
+      "bone": "upper_arm_R",
+      "preset": "arm_default"
+    }
+  ],
+  "tracks": [
+    {
+      "bone": "clavicle_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -2
+        },
+        {
+          "t": 0.42,
+          "angle": 6
+        },
+        {
+          "t": 1.68,
+          "angle": 5
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "clavicle_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -2
+        },
+        {
+          "t": 0.42,
+          "angle": 6
+        },
+        {
+          "t": 1.68,
+          "angle": 5
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -10
+        },
+        {
+          "t": 0.44,
+          "angle": 24
+        },
+        {
+          "t": 1.68,
+          "angle": 22
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.14,
+          "angle": -10
+        },
+        {
+          "t": 0.44,
+          "angle": 24
+        },
+        {
+          "t": 1.68,
+          "angle": 22
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_L",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 6
+        },
+        {
+          "t": 0.48,
+          "angle": 86
+        },
+        {
+          "t": 1.7,
+          "angle": 82
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "lower_arm_R",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.18,
+          "angle": 6
+        },
+        {
+          "t": 0.48,
+          "angle": 86
+        },
+        {
+          "t": 1.7,
+          "angle": 82
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0
+        },
+        {
+          "t": 0.16,
+          "angle": -3
+        },
+        {
+          "t": 0.46,
+          "angle": 9
+        },
+        {
+          "t": 1.68,
+          "angle": 8
+        },
+        {
+          "t": 2.1,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

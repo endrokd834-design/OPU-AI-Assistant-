@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 74 74" fill="none">
+  <g transform="translate(110 3091.6)">
+
+      <defs>
+        <radialGradient id="iris_R_ir" cx="-72" cy="-3048.6" r="29" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#34F59A"/>
+          <stop offset="56%" stop-color="#0FA06A"/>
+          <stop offset="100%" stop-color="#065F46"/>
+        </radialGradient>
+      </defs>
+      <circle cx="-72" cy="-3053.6" r="27" fill="url(#iris_R_ir)" stroke="#00F0FF" stroke-width="2.8"/>
+  </g>
+</svg>

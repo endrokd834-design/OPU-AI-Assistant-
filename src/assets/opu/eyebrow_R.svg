@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="44" viewBox="0 0 108 44" fill="none">
+  <g transform="translate(128 3129.6)">
+
+      <defs>
+        <linearGradient id="eyebrow_R_br" x1="-26" y1="-3105.6" x2="-118" y2="-3101.6" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E09A42"/>
+          <stop offset="60%" stop-color="#B8712A"/>
+          <stop offset="100%" stop-color="#8C4F19"/>
+        </linearGradient>
+      </defs>
+      <path d="M -28 -3099.6 C -52 -3118.6 -94 -3118.6 -118 -3099.6 C -92 -3110.6 -54 -3108.6 -28 -3099.6 Z" fill="url(#eyebrow_R_br)" stroke="#8C4F19" stroke-width="1"/>
+  </g>
+</svg>

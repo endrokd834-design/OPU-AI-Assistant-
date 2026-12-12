@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="302" viewBox="0 0 280 302" fill="none">
+  <g transform="translate(277 257)">
+
+      <defs>
+        <linearGradient id="boot_heel_R_hl" x1="-173.6" y1="-77.2" x2="-50.4" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ECE6FF"/>
+          <stop offset="55%" stop-color="#9B86FF"/>
+          <stop offset="100%" stop-color="#1E293B"/>
+        </linearGradient>
+      </defs>
+      <path d="M -167.44 -63.2 L -56.56 -63.2 L -59.64 -10 C -92 0 -132 0 -164.36 -10 Z" fill="url(#boot_heel_R_hl)" stroke="#101B5C" stroke-width="1.8"/>
+  </g>
+</svg>

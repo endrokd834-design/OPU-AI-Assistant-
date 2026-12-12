@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="97" viewBox="0 0 71 97" fill="none">
+  <g transform="translate(318.21 1585)">
+
+        <defs>
+          <linearGradient id="hand_R_thumb_2_th" x1="-276.59" y1="-1557" x2="-286.26" y2="-1516.44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFF3E8"/>
+            <stop offset="56%" stop-color="#FFDCC2"/>
+            <stop offset="100%" stop-color="#F5B896"/>
+          </linearGradient>
+          <filter id="hand_R_thumb_2_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.4"/>
+  </filter>
+          <clipPath id="hand_R_thumb_2_cp"><path d="M -303.84 -1552.04 Q -294.8 -1532.36 -286.26 -1512.51 Q -271.32 -1505.09 -264.64 -1520.37 Q -271.35 -1540.9 -276.59 -1561.96 Q -294.97 -1570.08 -303.84 -1552.04 Z"/></clipPath>
+        </defs>
+        <path d="M -303.84 -1552.04 Q -294.8 -1532.36 -286.26 -1512.51 Q -271.32 -1505.09 -264.64 -1520.37 Q -271.35 -1540.9 -276.59 -1561.96 Q -294.97 -1570.08 -303.84 -1552.04 Z" fill="url(#hand_R_thumb_2_th)" stroke="#C97E63" stroke-width="1.4" stroke-linejoin="round"/>
+        <g clip-path="url(#hand_R_thumb_2_cp)">
+          <path d="M -292.93 -1551.76 L -280.06 -1519.02" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.52" filter="url(#hand_R_thumb_2_sp)"/>
+          <circle cx="-275.45" cy="-1516.44" r="10.58" fill="#FF8C98" opacity="0.25"/>
+        </g>
+  </g>
+</svg>

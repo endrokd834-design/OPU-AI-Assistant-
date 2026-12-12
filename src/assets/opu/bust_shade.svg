@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="255" viewBox="0 0 450 255" fill="none">
+  <g transform="translate(225 2562)">
+
+    <defs>
+      <radialGradient id="bust_shade_hiL" cx="80.8" cy="-2464" r="92" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+        <stop offset="44%" stop-color="#26F3FF" stop-opacity="0.24"/>
+        <stop offset="100%" stop-color="#2D6BFF" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="bust_shade_hiR" cx="-80.8" cy="-2464" r="92" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+        <stop offset="44%" stop-color="#26F3FF" stop-opacity="0.24"/>
+        <stop offset="100%" stop-color="#2D6BFF" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="bust_shade_ao" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="6"/>
+  </filter>
+    </defs>
+    <ellipse cx="-86.8" cy="-2456" rx="84" ry="66" fill="url(#bust_shade_hiR)"/>
+    <ellipse cx="86.8" cy="-2456" rx="84" ry="66" fill="url(#bust_shade_hiL)"/>
+    <path d="M -156.8 -2416 C -116.8 -2356 -36.8 -2360 -26 -2396" stroke="#080D36" stroke-width="12" stroke-linecap="round" opacity="0.52" filter="url(#bust_shade_ao)"/>
+    <path d="M 156.8 -2416 C 116.8 -2356 36.8 -2360 26 -2396" stroke="#080D36" stroke-width="12" stroke-linecap="round" opacity="0.52" filter="url(#bust_shade_ao)"/>
+  </g>
+</svg>

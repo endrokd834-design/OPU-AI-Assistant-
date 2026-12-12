@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>OPU — Offline Mode</title>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #000000;
+        color: #e2e8f0;
+        font-family: system-ui, -apple-system, sans-serif;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .card {
+        max-width: 340px;
+        text-align: center;
+        padding: 28px 24px;
+        border-radius: 16px;
+        border: 1px solid rgba(0, 240, 255, 0.35);
+        background: rgba(7, 11, 20, 0.9);
+      }
+      .diamond {
+        width: 44px;
+        height: 44px;
+        margin: 0 auto 16px;
+        transform: rotate(45deg);
+        background: linear-gradient(135deg, #00f0ff, #9b5cff);
+        box-shadow: 0 0 24px rgba(0, 240, 255, 0.55);
+      }
+      h1 { font-size: 18px; margin: 0 0 8px; color: #ffffff; }
+      p { font-size: 13px; line-height: 1.5; color: #94a3b8; margin: 0 0 18px; }
+      button {
+        padding: 10px 18px;
+        border-radius: 10px;
+        border: 1px solid #00f0ff;
+        background: rgba(0, 240, 255, 0.14);
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="diamond"></div>
+      <h1>OPU Offline Mode</h1>
+      <p>The cached hologram app is offline. Reconnect or open the cached home screen to talk with OPU offline.</p>
+      <button type="button" onclick="window.location.href='/'">Return to OPU</button>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="129" viewBox="0 0 290 129" fill="none">
+  <g transform="translate(145 2776.4)">
+
+    <defs>
+      <linearGradient id="collar_cl" x1="-110" y1="-2736.8" x2="110" y2="-2684" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0E1F7A"/>
+        <stop offset="50%" stop-color="#2D6BFF"/>
+        <stop offset="100%" stop-color="#0E1F7A"/>
+      </linearGradient>
+      <filter id="collar_sp" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.6"/>
+  </filter>
+    </defs>
+    <!-- Inner lavender lining visible at stand-up mandarin rim -->
+    <path d="M -103.6 -2760.4 Q 0 -2736.4 103.6 -2760.4 L 105.6 -2740.4 Q 0 -2718.4 -105.6 -2740.4 Z" fill="#D8CCFF" stroke="#00F0FF" stroke-width="1.4"/>
+    <!-- Slim contoured mandarin collar exterior with neat front notch -->
+    <path d="M -109.6 -2754.4 C -64 -2728.4 -20 -2724.4 -6 -2720.4 L 0 -2668 L 6 -2720.4 C 20 -2724.4 64 -2728.4 109.6 -2754.4 L 119.6 -2684 C 56 -2660 20 -2658 0 -2656 C -20 -2658 -56 -2660 -119.6 -2684 Z" fill="url(#collar_cl)" stroke="#00F0FF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M -52 -2738.4 L -12 -2680" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.5" filter="url(#collar_sp)"/>
+  </g>
+</svg>

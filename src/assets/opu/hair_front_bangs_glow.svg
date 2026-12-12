@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="318" viewBox="0 0 390 318" fill="none">
+  <g transform="translate(195 3336)">
+
+    <defs><filter id="hair_front_bangs_glow_f" x="-45%" y="-45%" width="190%" height="190%">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+    <g filter="url(#hair_front_bangs_glow_f)">
+      <path d="M -134 -3215 C -118 -3155.6 -98 -3129.6 -80 -3111.6 M 134 -3215 C 118 -3155.6 98 -3129.6 80 -3111.6" stroke="#26F3FF" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+    </g>
+  </g>
+</svg>
